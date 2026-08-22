@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "featured-icon",
+	"title": "Featured icon",
+	"type": "registry:ui",
+	"description": "Untitled UI featured icon with theme, size, and color variants.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/featured-icon/featured-icon.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/featured-icon/featured-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/featured-icon/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

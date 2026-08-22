@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "button",
+	"title": "Button",
+	"type": "registry:ui",
+	"description": "Untitled UI button.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/buttons/button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/buttons/button.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/buttons/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

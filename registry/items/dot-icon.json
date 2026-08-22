@@ -1,0 +1,18 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "dot-icon",
+	"title": "Dot icon",
+	"type": "registry:ui",
+	"description": "Untitled UI status dot.",
+	"registryDependencies": [],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/dot-icon/dot.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/dot-icon/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

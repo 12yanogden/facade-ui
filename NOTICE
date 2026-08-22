@@ -1,0 +1,47 @@
+Facade UI
+Copyright notices for third-party material.
+
+This repository is licensed under the Apache License, Version 2.0, for original
+Svelte ports, tooling, and documentation.
+
+Portions of the visual design system are derived from Untitled UI React,
+which is licensed under the MIT License:
+
+  Copyright (c) 2025 Untitled UI
+  https://github.com/untitleduico/react
+
+The following files (and their derivatives) include Untitled UI MIT material:
+
+  - src/lib/styles/theme.css
+  - src/lib/styles/typography.css
+  - src/lib/styles/globals.css (adapted; React Aria plugin removed)
+  - src/lib/utils/cx.ts
+  - src/lib/utils/sort-cx.ts
+  - Component class strings and structure ported from
+    components/base/* and components/foundations/* in untitleduico/react
+
+The MIT license text for Untitled UI is reproduced below.
+
+---
+
+MIT License
+
+Copyright (c) 2025 Untitled UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

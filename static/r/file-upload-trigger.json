@@ -1,0 +1,23 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "file-upload-trigger",
+	"title": "File upload trigger",
+	"type": "registry:ui",
+	"description": "Untitled UI file upload trigger.",
+	"registryDependencies": [
+		"./button.json",
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/file-upload-trigger/file-upload-trigger.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { Snippet } from 'svelte';\n\timport type { Attachment } from 'svelte/attachments';\n\n\tlet {\n\t\tacceptedFileTypes,\n\t\tallowsMultiple = false,\n\t\tdefaultCamera,\n\t\tonSelect,\n\t\tacceptDirectory = false,\n\t\tchildren\n\t}: {\n\t\tacceptedFileTypes?: string[];\n\t\tallowsMultiple?: boolean;\n\t\tdefaultCamera?: 'user' | 'environment';\n\t\tonSelect?: (files: FileList | null) => void;\n\t\tacceptDirectory?: boolean;\n\t\tchildren: Snippet<[{ open: () => void }]>;\n\t} = $props();\n\n\tlet inputEl: HTMLInputElement | undefined;\n\n\tconst attachInput: Attachment<HTMLInputElement> = (node) => {\n\t\tinputEl = node;\n\t\treturn () => {\n\t\t\tif (inputEl === node) inputEl = undefined;\n\t\t};\n\t};\n\n\tfunction open() {\n\t\tif (!inputEl) return;\n\t\tinputEl.value = '';\n\t\tinputEl.click();\n\t}\n</script>\n\n{@render children({ open })}\n<input\n\t{@attach attachInput}\n\ttype=\"file\"\n\tclass=\"hidden\"\n\taccept={acceptedFileTypes?.join(',')}\n\tmultiple={allowsMultiple}\n\tcapture={defaultCamera}\n\twebkitdirectory={acceptDirectory ? true : undefined}\n\tonchange={(event) => onSelect?.(event.currentTarget.files)}\n/>\n"
+		},
+		{
+			"path": "src/lib/components/base/file-upload-trigger/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as FileUploadTrigger } from './file-upload-trigger.svelte';\nexport { default } from './file-upload-trigger.svelte';\n"
+		}
+	]
+}

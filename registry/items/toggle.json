@@ -1,0 +1,27 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "toggle",
+	"title": "Toggle",
+	"type": "registry:ui",
+	"description": "Untitled UI toggle.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/toggle/toggle.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/toggle/toggle-base.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/toggle/toggle.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/toggle/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

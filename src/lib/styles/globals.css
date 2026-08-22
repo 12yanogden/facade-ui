@@ -1,0 +1,82 @@
+/**
+ * Facade UI global styles.
+ * Adapted from Untitled UI React `styles/globals.css` (MIT).
+ * React Aria Tailwind plugin replaced with Bits UI-oriented variants.
+ */
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+@import './theme.css';
+@import './typography.css';
+
+@plugin '@tailwindcss/typography';
+@plugin 'tailwindcss-animate';
+
+@custom-variant dark (&:where(.dark-mode, .dark-mode *));
+@custom-variant label (& [data-label]);
+@custom-variant focus-input-within (&:has(input:focus));
+
+/* Bits UI v2 state attributes (replaces tailwindcss-react-aria-components). */
+@custom-variant data-open (&[data-state='open']);
+@custom-variant data-closed (&[data-state='closed']);
+@custom-variant data-checked (&[data-state='checked']);
+@custom-variant data-unchecked (&[data-state='unchecked']);
+@custom-variant data-indeterminate (&[data-state='indeterminate']);
+@custom-variant data-on (&[data-state='on']);
+@custom-variant data-off (&[data-state='off']);
+@custom-variant bits-disabled (&[data-disabled]:not([data-disabled='false']));
+@custom-variant data-highlighted (&[data-highlighted]:not([data-highlighted='false']));
+@custom-variant data-placeholder (&[data-placeholder]);
+@custom-variant selected (&[data-selected]:not([data-selected='false']), &[aria-pressed='true']);
+@custom-variant group-selected (&:is(:where(.group,[data-group]):has([data-selected]:not([data-selected='false']),[aria-pressed='true']) *));
+@custom-variant group-invalid (&:is(:where(.group,[data-group],[data-invalid]):has([data-invalid]:not([data-invalid='false'])) *));
+@custom-variant group-disabled (&:is(:where(.group,[data-group],[data-disabled]):has([data-disabled]:not([data-disabled='false'])) *));
+@custom-variant group-required (&:is(:where(.group,[data-group],[data-required]):has([data-required]:not([data-required='false'])) *));
+
+:root {
+	--font-inter: 'Inter Variable', 'Inter', sans-serif;
+}
+
+@utility scrollbar-hide {
+	&::-webkit-scrollbar {
+		display: none;
+		-webkit-appearance: none;
+	}
+
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+@utility transition-inherit-all {
+	transition-property: inherit;
+	transition-duration: inherit;
+	transition-timing-function: inherit;
+}
+
+html,
+body {
+	font-family: var(--font-body);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-variant-ligatures: contextual;
+	font-variant-ligatures: contextual;
+	-webkit-font-kerning: normal;
+	font-kerning: normal;
+}
+
+details summary::-webkit-details-marker {
+	display: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+input[type='number'] {
+	-moz-appearance: textfield;
+}
+
+input[type='search']::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+}

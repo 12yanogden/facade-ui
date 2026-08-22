@@ -1,0 +1,32 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "rating-stars",
+	"title": "Rating stars",
+	"type": "registry:ui",
+	"description": "Untitled UI star rating with partial fill.",
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/rating-stars/get-star-progress.ts",
+			"type": "registry:ui",
+			"content": "export const getStarProgress = (starPosition: number, rating: number, maxRating: number = 5) => {\n\tconst clampedRating = Math.min(Math.max(rating, 0), maxRating);\n\n\tconst diff = clampedRating - starPosition;\n\n\tif (diff >= 1) return 100;\n\tif (diff <= 0) return 0;\n\n\treturn Math.round(diff * 100);\n};\n"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-stars/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as RatingStars } from './rating-stars.svelte';\nexport { default as StarIcon } from './star-icon.svelte';\nexport { getStarProgress } from './get-star-progress';\n"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-stars/rating-stars.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { HTMLAttributes } from 'svelte/elements';\n\timport { cx } from '$lib/utils/cx';\n\timport { getStarProgress } from './get-star-progress';\n\timport StarIcon from './star-icon.svelte';\n\n\tlet {\n\t\trating = 5,\n\t\tstars = 5,\n\t\tstarClassName,\n\t\tclass: className,\n\t\t...rest\n\t}: HTMLAttributes<HTMLDivElement> & {\n\t\trating?: number;\n\t\tstars?: number;\n\t\tstarClassName?: string;\n\t} = $props();\n</script>\n\n<div {...rest} class={cx('flex', className)}>\n\t{#each Array.from({ length: stars }, (_, index) => index) as index (index)}\n\t\t<StarIcon progress={getStarProgress(index, rating, stars)} class={starClassName} />\n\t{/each}\n</div>\n"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-stars/star-icon.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { SVGAttributes } from 'svelte/elements';\n\timport { cx } from '$lib/utils/cx';\n\n\tlet {\n\t\tprogress = 100,\n\t\tclass: className,\n\t\t...rest\n\t}: SVGAttributes<SVGSVGElement> & { progress?: number } = $props();\n\n\tconst id = $props.id();\n</script>\n\n<svg\n\twidth=\"20\"\n\theight=\"20\"\n\tviewBox=\"0 0 20 20\"\n\tfill=\"none\"\n\t{...rest}\n\tclass={cx('size-5 text-yellow-400', className)}\n>\n\t<path\n\t\td=\"M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z\"\n\t\tclass=\"fill-bg-tertiary\"\n\t/>\n\t<g clip-path=\"url(#clip-{id})\">\n\t\t<path\n\t\t\td=\"M9.53834 1.60996C9.70914 1.19932 10.2909 1.19932 10.4617 1.60996L12.5278 6.57744C12.5998 6.75056 12.7626 6.86885 12.9495 6.88383L18.3123 7.31376C18.7556 7.3493 18.9354 7.90256 18.5976 8.19189L14.5117 11.6919C14.3693 11.8139 14.3071 12.0053 14.3506 12.1876L15.5989 17.4208C15.7021 17.8534 15.2315 18.1954 14.8519 17.9635L10.2606 15.1592C10.1006 15.0615 9.89938 15.0615 9.73937 15.1592L5.14806 17.9635C4.76851 18.1954 4.29788 17.8534 4.40108 17.4208L5.64939 12.1876C5.69289 12.0053 5.6307 11.8139 5.48831 11.6919L1.40241 8.19189C1.06464 7.90256 1.24441 7.3493 1.68773 7.31376L7.05054 6.88383C7.23744 6.86885 7.40024 6.75056 7.47225 6.57744L9.53834 1.60996Z\"\n\t\t\tfill=\"currentColor\"\n\t\t/>\n\t</g>\n\t<defs>\n\t\t<clipPath id=\"clip-{id}\">\n\t\t\t<rect width=\"{progress}%\" height=\"20\" fill=\"white\" />\n\t\t</clipPath>\n\t</defs>\n</svg>\n"
+		}
+	]
+}

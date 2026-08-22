@@ -1,0 +1,30 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "slider",
+	"title": "Slider",
+	"type": "registry:ui",
+	"description": "Untitled UI slider.",
+	"dependencies": [
+		"bits-ui"
+	],
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/slider/slider.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { Slider as SliderPrimitive } from 'bits-ui';\n\timport type { SliderSingleRootProps } from 'bits-ui';\n\timport { cx } from '$lib/utils/cx';\n\timport { styles, trackStyles, type SliderLabelPosition } from './slider.styles';\n\n\ttype Props = {\n\t\tvalue?: number | number[];\n\t\tmin?: number;\n\t\tmax?: number;\n\t\tminValue?: number;\n\t\tmaxValue?: number;\n\t\tlabelPosition?: SliderLabelPosition;\n\t\tlabelFormatter?: (value: number) => string;\n\t\tisDisabled?: boolean;\n\t\tclass?: string;\n\t} & Omit<\n\t\tSliderSingleRootProps,\n\t\t| 'type'\n\t\t| 'value'\n\t\t| 'min'\n\t\t| 'max'\n\t\t| 'disabled'\n\t\t| 'children'\n\t\t| 'child'\n\t\t| 'class'\n\t\t| 'thumbPositioning'\n\t\t| 'onValueChange'\n\t\t| 'onValueCommit'\n\t>;\n\n\tlet {\n\t\tvalue = $bindable(0),\n\t\tmin,\n\t\tmax,\n\t\tminValue,\n\t\tmaxValue,\n\t\tlabelPosition = 'default',\n\t\tlabelFormatter,\n\t\tisDisabled = false,\n\t\tclass: className,\n\t\t...rest\n\t}: Props = $props();\n\n\tconst resolvedMin = $derived(min ?? minValue ?? 0);\n\tconst resolvedMax = $derived(max ?? maxValue ?? 100);\n\tconst isRange = $derived(Array.isArray(value));\n\n\tconst fill = $derived.by(() => {\n\t\tconst values = Array.isArray(value) ? value : [value];\n\t\tconst span = resolvedMax - resolvedMin;\n\t\tif (span === 0) return { left: 0, width: 0 };\n\t\tif (values.length === 1) {\n\t\t\treturn { left: 0, width: ((values[0] - resolvedMin) / span) * 100 };\n\t\t}\n\t\tconst left = ((Math.min(...values) - resolvedMin) / span) * 100;\n\t\treturn {\n\t\t\tleft,\n\t\t\twidth: ((Math.max(...values) - resolvedMin) / span) * 100 - left\n\t\t};\n\t});\n\n\tconst defaultFormat = new Intl.NumberFormat(undefined, {\n\t\tstyle: 'percent',\n\t\tmaximumFractionDigits: 0\n\t});\n\n\tfunction formatThumb(thumbValue: number): string {\n\t\tif (labelFormatter) return labelFormatter(thumbValue);\n\t\treturn defaultFormat.format(thumbValue / 100);\n\t}\n\n\tconst rootClass = $derived(cx(trackStyles.root, 'block', className));\n\tconst thumbClass = $derived(\n\t\tcx(\n\t\t\ttrackStyles.thumb,\n\t\t\t'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring',\n\t\t\t'data-active:cursor-grabbing'\n\t\t)\n\t);\n</script>\n\n{#snippet track(thumbItems: { value: number; index: number }[])}\n\t<span class={trackStyles.rail}></span>\n\t<span class={trackStyles.fill} style=\"left: {fill.left}%; width: {fill.width}%\"></span>\n\t{#each thumbItems as thumb (thumb.index)}\n\t\t<SliderPrimitive.Thumb index={thumb.index} class={thumbClass}>\n\t\t\t<span class={cx('whitespace-nowrap', styles[labelPosition])}>{formatThumb(thumb.value)}</span>\n\t\t</SliderPrimitive.Thumb>\n\t{/each}\n{/snippet}\n\n{#if isRange}\n\t<SliderPrimitive.Root\n\t\t{...rest}\n\t\ttype=\"multiple\"\n\t\tvalue={value as number[]}\n\t\tonValueChange={(next) => {\n\t\t\tvalue = next;\n\t\t}}\n\t\tmin={resolvedMin}\n\t\tmax={resolvedMax}\n\t\tdisabled={isDisabled}\n\t\tthumbPositioning=\"exact\"\n\t\tclass={rootClass}\n\t>\n\t\t{#snippet children({ thumbItems })}\n\t\t\t{@render track(thumbItems)}\n\t\t{/snippet}\n\t</SliderPrimitive.Root>\n{:else}\n\t<SliderPrimitive.Root\n\t\t{...rest}\n\t\ttype=\"single\"\n\t\tvalue={value as number}\n\t\tonValueChange={(next) => {\n\t\t\tvalue = next;\n\t\t}}\n\t\tmin={resolvedMin}\n\t\tmax={resolvedMax}\n\t\tdisabled={isDisabled}\n\t\tthumbPositioning=\"exact\"\n\t\tclass={rootClass}\n\t>\n\t\t{#snippet children({ thumbItems })}\n\t\t\t{@render track(thumbItems)}\n\t\t{/snippet}\n\t</SliderPrimitive.Root>\n{/if}\n"
+		},
+		{
+			"path": "src/lib/components/base/slider/slider.styles.ts",
+			"type": "registry:ui",
+			"content": "import { sortCx } from '$lib/utils/sort-cx';\n\nexport type SliderLabelPosition = 'default' | 'bottom' | 'top-floating';\n\n/**\n * Untitled UI slider label class strings (MIT).\n * Ported from untitleduico/react `components/base/slider/slider.tsx`.\n */\nexport const styles = sortCx({\n\tdefault: 'hidden',\n\tbottom:\n\t\t'absolute top-2 left-1/2 -translate-x-1/2 translate-y-full text-md font-medium text-primary',\n\t'top-floating':\n\t\t'absolute -top-2 left-1/2 -translate-x-1/2 -translate-y-full rounded-lg bg-primary px-2 py-1.5 text-xs font-semibold text-secondary shadow-lg ring-1 ring-secondary_alt'\n});\n\nexport const trackStyles = {\n\troot: 'relative h-6 w-full',\n\trail: 'absolute top-1/2 h-2 w-full -translate-y-1/2 rounded-full bg-quaternary',\n\tfill: 'absolute top-1/2 h-2 w-full -translate-y-1/2 rounded-full bg-brand-solid',\n\tthumb:\n\t\t'box-border size-6 cursor-grab rounded-full bg-slider-handle-bg shadow-md ring-2 ring-slider-handle-border ring-inset'\n};\n"
+		},
+		{
+			"path": "src/lib/components/base/slider/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as Slider } from './slider.svelte';\nexport { styles as sliderStyles, trackStyles } from './slider.styles';\nexport type { SliderLabelPosition } from './slider.styles';\n"
+		}
+	]
+}

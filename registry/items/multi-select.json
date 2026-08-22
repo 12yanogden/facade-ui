@@ -1,0 +1,43 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "multi-select",
+	"title": "Multi-select",
+	"type": "registry:ui",
+	"description": "Untitled UI multi-select.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:form", "local:cx", "local:avatar", "local:button"],
+	"files": [
+		{
+			"path": "src/lib/components/base/select/multi-select.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select-item.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/types.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/chevron-down.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/check.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/search.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

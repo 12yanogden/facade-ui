@@ -1,0 +1,20 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "dot-icon",
+	"title": "Dot icon",
+	"type": "registry:ui",
+	"description": "Untitled UI status dot.",
+	"registryDependencies": [],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/dot-icon/dot.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { SVGAttributes } from 'svelte/elements';\n\n\tconst sizes = {\n\t\tsm: {\n\t\t\twh: 8,\n\t\t\tc: 4,\n\t\t\tr: 2.5\n\t\t},\n\t\tmd: {\n\t\t\twh: 10,\n\t\t\tc: 5,\n\t\t\tr: 4\n\t\t}\n\t};\n\n\tlet { size = 'md', ...rest }: SVGAttributes<SVGSVGElement> & { size?: 'sm' | 'md' } = $props();\n\n\tlet dims = $derived(sizes[size]);\n</script>\n\n<svg width={dims.wh} height={dims.wh} viewBox=\"0 0 {dims.wh} {dims.wh}\" fill=\"none\" {...rest}>\n\t<circle cx={dims.c} cy={dims.c} r={dims.r} fill=\"currentColor\" stroke=\"currentColor\" />\n</svg>\n"
+		},
+		{
+			"path": "src/lib/components/foundations/dot-icon/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as Dot } from './dot.svelte';\n"
+		}
+	]
+}

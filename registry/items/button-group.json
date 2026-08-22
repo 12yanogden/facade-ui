@@ -1,0 +1,30 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "button-group",
+	"title": "Button group",
+	"type": "registry:ui",
+	"description": "Untitled UI button group.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/button-group/button-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-group/button-group-item.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-group/button-group.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-group/button-group-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-group/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

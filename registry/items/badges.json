@@ -1,0 +1,38 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "badges",
+	"title": "Badges",
+	"type": "registry:ui",
+	"description": "Untitled UI badges.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/badges/badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/badges/badge-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/badges/badge-dot.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/badges/badge-close-x.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/badges/badge.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/badges/badge-types.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/badges/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

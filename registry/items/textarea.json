@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "textarea",
+	"title": "Textarea",
+	"type": "registry:ui",
+	"description": "Untitled UI textarea.",
+	"registryDependencies": ["local:form", "local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/textarea/textarea.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/textarea/textarea.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/textarea/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "logo",
+	"title": "Logo",
+	"type": "registry:ui",
+	"description": "Untitled UI wordmark and minimal mark.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/logo/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/logo/untitledui-logo-minimal.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/logo/untitledui-logo.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

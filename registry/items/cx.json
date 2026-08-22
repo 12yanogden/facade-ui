@@ -1,0 +1,18 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "cx",
+	"title": "cx / sortCx",
+	"type": "registry:lib",
+	"description": "Untitled UI class-merge helpers (tailwind-merge + sortCx).",
+	"dependencies": ["tailwind-merge"],
+	"files": [
+		{
+			"path": "src/lib/utils/cx.ts",
+			"type": "registry:lib"
+		},
+		{
+			"path": "src/lib/utils/sort-cx.ts",
+			"type": "registry:lib"
+		}
+	]
+}

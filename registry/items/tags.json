@@ -1,0 +1,50 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "tags",
+	"title": "Tags",
+	"type": "registry:ui",
+	"description": "Untitled UI tags.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/tags/tag.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-list.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-avatar.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-checkbox.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-close-x.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-dot.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/tag.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tags/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

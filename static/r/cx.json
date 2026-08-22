@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "cx",
+	"title": "cx / sortCx",
+	"type": "registry:lib",
+	"description": "Untitled UI class-merge helpers (tailwind-merge + sortCx).",
+	"dependencies": [
+		"tailwind-merge"
+	],
+	"files": [
+		{
+			"path": "src/lib/utils/cx.ts",
+			"type": "registry:lib",
+			"content": "import { clsx, type ClassValue } from 'clsx';\nimport { extendTailwindMerge, type ClassNameValue } from 'tailwind-merge';\n\nconst twMerge = extendTailwindMerge({\n\textend: {\n\t\ttheme: {\n\t\t\ttext: ['display-xs', 'display-sm', 'display-md', 'display-lg', 'display-xl', 'display-2xl']\n\t\t}\n\t}\n});\n\n/**\n * Merge Tailwind classes, including Untitled UI display type-scale utilities.\n * Ported from Untitled UI React `utils/cx.ts` (MIT), plus `clsx` so Svelte `class` props type-check.\n */\nexport function cx(...inputs: ClassValue[]): string {\n\treturn twMerge(clsx(inputs) as ClassNameValue);\n}\n"
+		},
+		{
+			"path": "src/lib/utils/sort-cx.ts",
+			"type": "registry:lib",
+			"content": "/**\n * Identity helper so style objects stay IntelliSense-friendly.\n * Ported from Untitled UI React `utils/cx.ts` (MIT).\n */\nexport function sortCx<\n\tT extends Record<string, string | number | Record<string, string | number | Record<string, string | number>>>\n>(classes: T): T {\n\treturn classes;\n}\n"
+		}
+	]
+}

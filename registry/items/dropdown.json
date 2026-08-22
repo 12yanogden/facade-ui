@@ -1,0 +1,105 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "dropdown",
+	"title": "Dropdown",
+	"type": "registry:ui",
+	"description": "Untitled UI dropdown menu.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": [
+		"local:cx",
+		"local:avatar",
+		"local:checkbox",
+		"local:radio-buttons",
+		"local:toggle"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/dropdown/dropdown.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-trigger.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-dots-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-popover.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-menu.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-item.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-item-inner.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-separator.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-section.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-section-header.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-section-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-checkbox-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-radio-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-sub.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-sub-trigger.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown-sub-content.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/check-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/chevron-right-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dots-vertical-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/dropdown.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/placement.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/dropdown/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

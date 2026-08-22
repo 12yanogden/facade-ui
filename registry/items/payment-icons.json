@@ -1,0 +1,238 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "payment-icons",
+	"title": "Payment icons",
+	"type": "registry:ui",
+	"description": "Untitled UI payment method icons.",
+	"registryDependencies": [],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/payment-icons/affirm-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/afterpay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/alipay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/amazon-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/amex-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/apple-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/ayden-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/bancontact-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/binance-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/bitcoin-cash-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/bitcoin-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/bitpay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/braintree-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/cash-app-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/citadele-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/coinbase-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/diners-club-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/discover-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/elo-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/etherium-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/forbrugsforeningen-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/giropay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/google-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/ideal-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/interac-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/jcb-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/klarna-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/lightcoin-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/maestro-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/mastercard-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/payoneer-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/paypal-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/paysafe-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/qiwi-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/razorpay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/revolut-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/ru-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/samsung-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/sepa-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/shop-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/shopee-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/skrill-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/sofort-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/stripe-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/union-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/upi-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/venmo-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/verifone-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/visa-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/we-chat-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/we-chat-pay-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/webmoney-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/wise-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/yandex-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/zelle-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/payment-icons/zip-pay-icon.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

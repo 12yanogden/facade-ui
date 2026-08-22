@@ -1,0 +1,32 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "form",
+	"title": "Form",
+	"type": "registry:ui",
+	"description": "Untitled UI form field primitives.",
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/form/label.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { Snippet } from 'svelte';\n\timport type { HTMLLabelAttributes } from 'svelte/elements';\n\timport HelpCircle from '$lib/icons/help-circle.svelte';\n\timport { cx } from '$lib/utils/cx';\n\n\tlet {\n\t\tisInvalid,\n\t\tisRequired,\n\t\ttooltip,\n\t\ttooltipDescription,\n\t\tchildren,\n\t\tclass: className,\n\t\t...rest\n\t}: HTMLLabelAttributes & {\n\t\tisInvalid?: boolean;\n\t\tisRequired?: boolean;\n\t\ttooltip?: string;\n\t\ttooltipDescription?: string;\n\t\tchildren?: Snippet;\n\t} = $props();\n</script>\n\n<label\n\tdata-label=\"true\"\n\tclass={cx(\n\t\t'flex cursor-default items-center gap-0.5 text-sm font-medium text-secondary',\n\t\tclassName\n\t)}\n\t{...rest}\n>\n\t{@render children?.()}\n\t<span\n\t\tclass={cx(\n\t\t\t'hidden text-brand-tertiary',\n\t\t\tisRequired && 'block',\n\t\t\ttypeof isRequired === 'undefined' && 'group-required:block',\n\t\t\tisInvalid && 'text-error-primary',\n\t\t\ttypeof isInvalid === 'undefined' && 'group-invalid:text-error-primary'\n\t\t)}\n\t>\n\t\t*\n\t</span>\n\t{#if tooltip}\n\t\t<button\n\t\t\ttype=\"button\"\n\t\t\tclass=\"cursor-pointer text-fg-quaternary transition duration-200 hover:text-fg-quaternary_hover focus:text-fg-quaternary_hover\"\n\t\t\ttitle={tooltipDescription ? `${tooltip}\\n${tooltipDescription}` : tooltip}\n\t\t>\n\t\t\t<HelpCircle class=\"size-4\" />\n\t\t</button>\n\t{/if}\n</label>\n"
+		},
+		{
+			"path": "src/lib/components/base/form/hint-text.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { Snippet } from 'svelte';\n\timport type { HTMLAttributes } from 'svelte/elements';\n\timport { cx } from '$lib/utils/cx';\n\n\tlet {\n\t\tisInvalid,\n\t\tsize = 'md',\n\t\tchildren,\n\t\tclass: className,\n\t\t...rest\n\t}: HTMLAttributes<HTMLParagraphElement> & {\n\t\tisInvalid?: boolean;\n\t\tsize?: 'sm' | 'md';\n\t\tchildren?: Snippet;\n\t} = $props();\n</script>\n\n<p\n\tdata-slot={isInvalid ? 'errorMessage' : 'description'}\n\tclass={cx(\n\t\t'text-sm text-tertiary',\n\t\tsize === 'sm' && 'text-xs',\n\t\t'in-data-[input-size=sm]:text-xs',\n\t\tisInvalid && 'text-error-primary',\n\t\t'group-invalid:text-error-primary',\n\t\tclassName\n\t)}\n\t{...rest}\n>\n\t{@render children?.()}\n</p>\n"
+		},
+		{
+			"path": "src/lib/components/base/form/form.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { Snippet } from 'svelte';\n\timport type { HTMLFormAttributes } from 'svelte/elements';\n\n\tlet { children, ...rest }: HTMLFormAttributes & { children?: Snippet } = $props();\n</script>\n\n<form {...rest}>\n\t{@render children?.()}\n</form>\n"
+		},
+		{
+			"path": "src/lib/components/base/form/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as Label } from './label.svelte';\nexport { default as HintText } from './hint-text.svelte';\nexport { default as Form } from './form.svelte';\n"
+		}
+	]
+}

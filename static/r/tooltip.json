@@ -1,0 +1,45 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "tooltip",
+	"title": "Tooltip",
+	"type": "registry:ui",
+	"description": "Untitled UI tooltip.",
+	"dependencies": [
+		"bits-ui"
+	],
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/tooltip/tooltip.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { Tooltip as TooltipPrimitive } from 'bits-ui';\n\timport type { Snippet } from 'svelte';\n\timport { cx } from '$lib/utils/cx';\n\timport { placementToFloating, type TooltipPlacement } from './placement';\n\timport { setTooltipContext } from './tooltip-context';\n\timport { styles } from './tooltip.styles';\n\n\ttype TriggerChildProps = { props: Record<string, unknown> };\n\n\tlet {\n\t\ttitle,\n\t\tdescription,\n\t\tarrow = false,\n\t\tdelay = 300,\n\t\tplacement = 'top',\n\t\toffset = 6,\n\t\tcrossOffset,\n\t\tisDisabled = false,\n\t\tdisabled,\n\t\topen,\n\t\tisOpen,\n\t\tonOpenChange,\n\t\tchildren,\n\t\tchild,\n\t\tclass: className\n\t}: {\n\t\ttitle: string | Snippet;\n\t\tdescription?: string | Snippet;\n\t\tarrow?: boolean;\n\t\tdelay?: number;\n\t\tplacement?: TooltipPlacement;\n\t\toffset?: number;\n\t\tcrossOffset?: number;\n\t\tisDisabled?: boolean;\n\t\tdisabled?: boolean;\n\t\topen?: boolean;\n\t\tisOpen?: boolean;\n\t\tonOpenChange?: (open: boolean) => void;\n\t\tchildren?: Snippet;\n\t\tchild?: Snippet<[TriggerChildProps]>;\n\t\tclass?: string;\n\t} = $props();\n\n\tlet floating = $derived(placementToFloating(placement));\n\tlet alignOffset = $derived(crossOffset ?? floating.alignOffset);\n\tlet resolvedOpen = $derived(open ?? isOpen);\n\tlet resolvedDisabled = $derived(disabled ?? isDisabled);\n\n\tsetTooltipContext({ ownsTrigger: true });\n</script>\n\n<TooltipPrimitive.Provider delayDuration={delay} disabled={resolvedDisabled}>\n\t<TooltipPrimitive.Root\n\t\tdelayDuration={delay}\n\t\tdisabled={resolvedDisabled}\n\t\topen={resolvedOpen}\n\t\t{onOpenChange}\n\t>\n\t\t{#if child}\n\t\t\t<TooltipPrimitive.Trigger {child} disabled={resolvedDisabled} />\n\t\t{:else}\n\t\t\t<TooltipPrimitive.Trigger class={styles.common.trigger} disabled={resolvedDisabled}>\n\t\t\t\t{@render children?.()}\n\t\t\t</TooltipPrimitive.Trigger>\n\t\t{/if}\n\n\t\t<TooltipPrimitive.Content\n\t\t\tside={floating.side}\n\t\t\talign={floating.align}\n\t\t\tsideOffset={offset}\n\t\t\t{alignOffset}\n\t\t\tclass={cx(\n\t\t\t\tstyles.common.content,\n\t\t\t\tstyles.common.enter,\n\t\t\t\tdescription ? 'py-3' : 'py-2',\n\t\t\t\tclassName\n\t\t\t)}\n\t\t>\n\t\t\t<span class={styles.common.title}>\n\t\t\t\t{#if typeof title === 'string'}\n\t\t\t\t\t{title}\n\t\t\t\t{:else}\n\t\t\t\t\t{@render title()}\n\t\t\t\t{/if}\n\t\t\t</span>\n\n\t\t\t{#if description}\n\t\t\t\t<span class={styles.common.description}>\n\t\t\t\t\t{#if typeof description === 'string'}\n\t\t\t\t\t\t{description}\n\t\t\t\t\t{:else}\n\t\t\t\t\t\t{@render description()}\n\t\t\t\t\t{/if}\n\t\t\t\t</span>\n\t\t\t{/if}\n\n\t\t\t{#if arrow}\n\t\t\t\t<TooltipPrimitive.Arrow width={10} height={5} class={styles.common.arrow} />\n\t\t\t{/if}\n\t\t</TooltipPrimitive.Content>\n\t</TooltipPrimitive.Root>\n</TooltipPrimitive.Provider>\n"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/tooltip-trigger.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { Tooltip as TooltipPrimitive } from 'bits-ui';\n\timport type { Snippet } from 'svelte';\n\timport { cx } from '$lib/utils/cx';\n\timport { getTooltipContext } from './tooltip-context';\n\timport { styles } from './tooltip.styles';\n\n\ttype TriggerChildProps = { props: Record<string, unknown> };\n\n\tlet {\n\t\tclass: className,\n\t\tchildren,\n\t\tchild,\n\t\tdisabled,\n\t\t...rest\n\t}: {\n\t\tclass?: string;\n\t\tchildren?: Snippet;\n\t\tchild?: Snippet<[TriggerChildProps]>;\n\t\tdisabled?: boolean;\n\t} = $props();\n\n\tconst tooltip = getTooltipContext();\n\tlet nested = $derived(Boolean(tooltip?.ownsTrigger));\n</script>\n\n{#if nested}\n\t<span class={cx(styles.common.trigger, className)}>\n\t\t{@render children?.()}\n\t</span>\n{:else}\n\t<TooltipPrimitive.Trigger\n\t\t{disabled}\n\t\tclass={cx(styles.common.trigger, className)}\n\t\t{child}\n\t\t{...rest}\n\t>\n\t\t{@render children?.()}\n\t</TooltipPrimitive.Trigger>\n{/if}\n"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/tooltip-context.ts",
+			"type": "registry:ui",
+			"content": "import { getContext, hasContext, setContext } from 'svelte';\n\nconst KEY = Symbol('facade-ui.tooltip');\n\nexport type TooltipContext = {\n\townsTrigger: boolean;\n};\n\nexport function setTooltipContext(value: TooltipContext) {\n\tsetContext(KEY, value);\n}\n\nexport function getTooltipContext(): TooltipContext | undefined {\n\treturn hasContext(KEY) ? getContext(KEY) : undefined;\n}\n"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/tooltip.styles.ts",
+			"type": "registry:ui",
+			"content": "import { sortCx } from '$lib/utils/sort-cx';\n\n/**\n * Untitled UI tooltip class strings (MIT).\n * Ported from untitleduico/react `components/base/tooltip/tooltip.tsx`.\n */\nexport const styles = sortCx({\n\tcommon: {\n\t\tcontent:\n\t\t\t'z-50 flex max-w-xs origin-(--trigger-anchor-point) flex-col items-start gap-1 rounded-lg bg-primary-solid px-3 shadow-lg will-change-transform',\n\t\ttitle: 'text-xs font-semibold text-white',\n\t\tdescription: 'text-xs font-medium text-tooltip-supporting-text',\n\t\ttrigger: 'h-max w-max outline-hidden',\n\t\tenter:\n\t\t\t'ease-out animate-in fade-in zoom-in-95 data-[side=left]:slide-in-from-right-0.5 data-[side=right]:slide-in-from-left-0.5 data-[side=top]:slide-in-from-bottom-0.5 data-[side=bottom]:slide-in-from-top-0.5',\n\t\tarrow: 'size-2.5 fill-bg-primary-solid'\n\t}\n});\n"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/placement.ts",
+			"type": "registry:ui",
+			"content": "export type TooltipPlacement =\n\t| 'top'\n\t| 'bottom'\n\t| 'left'\n\t| 'right'\n\t| 'top left'\n\t| 'top right'\n\t| 'top start'\n\t| 'top end'\n\t| 'bottom left'\n\t| 'bottom right'\n\t| 'bottom start'\n\t| 'bottom end'\n\t| 'left top'\n\t| 'left bottom'\n\t| 'right top'\n\t| 'right bottom';\n\nexport type TooltipSide = 'top' | 'right' | 'bottom' | 'left';\nexport type TooltipAlign = 'start' | 'center' | 'end';\n\nconst LEFT_PLACEMENTS = new Set(['top left', 'top end', 'bottom left', 'bottom end']);\nconst RIGHT_PLACEMENTS = new Set(['top right', 'top start', 'bottom right', 'bottom start']);\n\n/**\n * Map Untitled UI / React Aria placement strings to Bits UI side + align.\n * Cross-offset matches Untitled UI tooltip.tsx for corner placements.\n */\nexport function placementToFloating(placement: TooltipPlacement): {\n\tside: TooltipSide;\n\talign: TooltipAlign;\n\talignOffset: number;\n} {\n\tconst [sideToken, alignToken] = placement.split(' ') as [TooltipSide, string | undefined];\n\tconst side: TooltipSide = sideToken ?? 'top';\n\n\tlet align: TooltipAlign = 'center';\n\tif (alignToken === 'left' || alignToken === 'start' || alignToken === 'top') {\n\t\talign = 'start';\n\t} else if (alignToken === 'right' || alignToken === 'end' || alignToken === 'bottom') {\n\t\talign = 'end';\n\t}\n\n\tconst alignOffset = LEFT_PLACEMENTS.has(placement)\n\t\t? -12\n\t\t: RIGHT_PLACEMENTS.has(placement)\n\t\t\t? 12\n\t\t\t: 0;\n\n\treturn { side, align, alignOffset };\n}\n"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as Tooltip } from './tooltip.svelte';\nexport { default as TooltipTrigger } from './tooltip-trigger.svelte';\nexport { styles as tooltipStyles } from './tooltip.styles';\nexport { placementToFloating } from './placement';\nexport type { TooltipAlign, TooltipPlacement, TooltipSide } from './placement';\n"
+		}
+	]
+}

@@ -1,0 +1,58 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "avatar",
+	"title": "Avatar",
+	"type": "registry:ui",
+	"description": "Untitled UI avatar.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/avatar/avatar.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar-add-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar-company-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar-count.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar-label-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar-online-indicator.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar-profile-photo.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/avatar.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/user-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/utils.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/verified-tick.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/avatar/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

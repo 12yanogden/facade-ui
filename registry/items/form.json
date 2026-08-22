@@ -1,0 +1,26 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "form",
+	"title": "Form",
+	"type": "registry:ui",
+	"description": "Untitled UI form field primitives.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/form/label.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/form/hint-text.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/form/form.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/form/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

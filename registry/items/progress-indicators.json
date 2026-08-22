@@ -1,0 +1,42 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "progress-indicators",
+	"title": "Progress indicators",
+	"type": "registry:ui",
+	"description": "Untitled UI progress bars and circles.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/progress-indicators/progress-bar-base.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/progress-bar.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/progress-bar-circle.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/progress-bar-half-circle.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/circle-progress-bar.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/progress-circles.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/progress-indicators.types.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/progress-indicators/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

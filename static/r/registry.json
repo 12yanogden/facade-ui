@@ -1,0 +1,1336 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry.json",
+	"name": "facade-ui",
+	"homepage": "https://facade-ui.local",
+	"items": [
+		{
+			"name": "avatar",
+			"title": "Avatar",
+			"type": "registry:ui",
+			"description": "Untitled UI avatar.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/avatar/avatar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar-add-button.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar-company-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar-count.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar-label-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar-online-indicator.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar-profile-photo.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/avatar.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/user-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/utils.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/verified-tick.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/avatar/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "badges",
+			"title": "Badges",
+			"type": "registry:ui",
+			"description": "Untitled UI badges.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/badges/badge.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/badges/badge-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/badges/badge-dot.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/badges/badge-close-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/badges/badge.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/badges/badge-types.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/badges/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "button",
+			"title": "Button",
+			"type": "registry:ui",
+			"description": "Untitled UI button.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/buttons/button.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/buttons/button.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/buttons/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "button-group",
+			"title": "Button group",
+			"type": "registry:ui",
+			"description": "Untitled UI button group.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/button-group/button-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-group/button-group-item.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-group/button-group.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-group/button-group-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-group/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "checkbox",
+			"title": "Checkbox",
+			"type": "registry:ui",
+			"description": "Untitled UI checkbox.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/checkbox/checkbox.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/checkbox/checkbox-base.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/checkbox/checkbox.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/checkbox/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "cx",
+			"title": "cx / sortCx",
+			"type": "registry:lib",
+			"description": "Untitled UI class-merge helpers (tailwind-merge + sortCx).",
+			"dependencies": [
+				"tailwind-merge"
+			],
+			"files": [
+				{
+					"path": "src/lib/utils/cx.ts",
+					"type": "registry:lib"
+				},
+				{
+					"path": "src/lib/utils/sort-cx.ts",
+					"type": "registry:lib"
+				}
+			]
+		},
+		{
+			"name": "dot-icon",
+			"title": "Dot icon",
+			"type": "registry:ui",
+			"description": "Untitled UI status dot.",
+			"registryDependencies": [],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/dot-icon/dot.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/dot-icon/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "dropdown",
+			"title": "Dropdown",
+			"type": "registry:ui",
+			"description": "Untitled UI dropdown menu.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./cx.json",
+				"./avatar.json",
+				"./checkbox.json",
+				"./radio-buttons.json",
+				"./toggle.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/dropdown/dropdown.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-trigger.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-dots-button.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-popover.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-menu.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-item.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-item-inner.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-separator.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-section.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-section-header.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-section-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-checkbox-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-radio-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-sub.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-sub-trigger.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown-sub-content.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/check-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/chevron-right-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dots-vertical-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/dropdown.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/placement.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/dropdown/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "featured-icon",
+			"title": "Featured icon",
+			"type": "registry:ui",
+			"description": "Untitled UI featured icon with theme, size, and color variants.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/featured-icon/featured-icon.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/featured-icon/featured-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/featured-icon/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "file-upload-trigger",
+			"title": "File upload trigger",
+			"type": "registry:ui",
+			"description": "Untitled UI file upload trigger.",
+			"registryDependencies": [
+				"./button.json",
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/file-upload-trigger/file-upload-trigger.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/file-upload-trigger/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "form",
+			"title": "Form",
+			"type": "registry:ui",
+			"description": "Untitled UI form field primitives.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/form/label.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/form/hint-text.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/form/form.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/form/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "input",
+			"title": "Input",
+			"type": "registry:ui",
+			"description": "Untitled UI input and input group.",
+			"registryDependencies": [
+				"./form.json",
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/input/input.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-base.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-prefix.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/text-field.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/text-field-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "integration-icons",
+			"title": "Integration icons",
+			"type": "registry:ui",
+			"description": "Untitled UI product integration icons.",
+			"registryDependencies": [],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/integration-icons/bolt-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/chatgpt-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/claude-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/cursor-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/figma-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/gemini-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/github-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/grok-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/lovable-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/nextjs-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/perplexity-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/react-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/replit-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/tailwind-css-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/v0-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/integration-icons/vite-icon.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "logo",
+			"title": "Logo",
+			"type": "registry:ui",
+			"description": "Untitled UI wordmark and minimal mark.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/logo/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/logo/untitledui-logo-minimal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/logo/untitledui-logo.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "multi-select",
+			"title": "Multi-select",
+			"type": "registry:ui",
+			"description": "Untitled UI multi-select.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./form.json",
+				"./cx.json",
+				"./avatar.json",
+				"./button.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/select/multi-select.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select-item.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/types.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/chevron-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/search.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "payment-icons",
+			"title": "Payment icons",
+			"type": "registry:ui",
+			"description": "Untitled UI payment method icons.",
+			"registryDependencies": [],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/payment-icons/affirm-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/afterpay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/alipay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/amazon-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/amex-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/apple-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/ayden-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/bancontact-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/binance-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/bitcoin-cash-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/bitcoin-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/bitpay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/braintree-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/cash-app-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/citadele-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/coinbase-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/diners-club-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/discover-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/elo-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/etherium-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/forbrugsforeningen-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/giropay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/google-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/ideal-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/interac-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/jcb-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/klarna-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/lightcoin-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/maestro-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/mastercard-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/payoneer-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/paypal-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/paysafe-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/qiwi-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/razorpay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/revolut-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/ru-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/samsung-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/sepa-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/shop-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/shopee-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/skrill-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/sofort-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/stripe-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/union-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/upi-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/venmo-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/verifone-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/visa-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/we-chat-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/we-chat-pay-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/webmoney-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/wise-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/yandex-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/zelle-icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/payment-icons/zip-pay-icon.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "play-button-icon",
+			"title": "Play button icon",
+			"type": "registry:ui",
+			"description": "Untitled UI play/pause overlay button.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/play-button-icon/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/play-button-icon/play-button-icon.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "progress-indicators",
+			"title": "Progress indicators",
+			"type": "registry:ui",
+			"description": "Untitled UI progress bars and circles.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/progress-indicators/progress-bar-base.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/progress-bar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/progress-bar-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/progress-bar-half-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/circle-progress-bar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/progress-circles.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/progress-indicators.types.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/progress-indicators/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "radio-buttons",
+			"title": "Radio buttons",
+			"type": "registry:ui",
+			"description": "Untitled UI radio buttons.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/radio-buttons/radio-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/radio-buttons/radio-button.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/radio-buttons/radio-button-base.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/radio-buttons/radio-group-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/radio-buttons/radio-buttons.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/radio-buttons/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "rating-badge",
+			"title": "Rating badge",
+			"type": "registry:ui",
+			"description": "Untitled UI wreath rating badge.",
+			"registryDependencies": [
+				"./rating-stars.json",
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/rating-badge/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/rating-badge/rating-badge.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/rating-badge/wreath.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "rating-stars",
+			"title": "Rating stars",
+			"type": "registry:ui",
+			"description": "Untitled UI star rating with partial fill.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/rating-stars/get-star-progress.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/rating-stars/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/rating-stars/rating-stars.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/rating-stars/star-icon.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "select",
+			"title": "Select",
+			"type": "registry:ui",
+			"description": "Untitled UI select.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./form.json",
+				"./cx.json",
+				"./avatar.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/select/select.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select-item.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select-native.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/select-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/types.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/chevron-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "slider",
+			"title": "Slider",
+			"type": "registry:ui",
+			"description": "Untitled UI slider.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/slider/slider.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/slider/slider.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/slider/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "social-icons",
+			"title": "Social icons",
+			"type": "registry:ui",
+			"description": "Untitled UI social brand icons.",
+			"registryDependencies": [],
+			"files": [
+				{
+					"path": "src/lib/components/foundations/social-icons/angel-list.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/apple.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/clubhouse.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/discord.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/dribbble.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/facebook.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/figma.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/github.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/google.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/index.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/instagram.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/layers.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/linkedin.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/pinterest.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/reddit.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/signal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/snapchat.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/telegram.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/tiktok.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/tumblr.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/twitter.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/foundations/social-icons/youtube.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "tags",
+			"title": "Tags",
+			"type": "registry:ui",
+			"description": "Untitled UI tags.",
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/tags/tag.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-group.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-list.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-avatar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-checkbox.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-close-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-dot.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/tag.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tags/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "textarea",
+			"title": "Textarea",
+			"type": "registry:ui",
+			"description": "Untitled UI textarea.",
+			"registryDependencies": [
+				"./form.json",
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/textarea/textarea.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/textarea/textarea.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/textarea/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "theme",
+			"title": "Theme tokens",
+			"type": "registry:theme",
+			"description": "Untitled UI Tailwind v4 theme, typography, and globals (including .dark-mode).",
+			"dependencies": [
+				"@fontsource-variable/inter",
+				"tailwindcss-animate",
+				"@tailwindcss/typography"
+			],
+			"files": [
+				{
+					"path": "src/lib/styles/theme.css",
+					"type": "registry:file",
+					"target": "src/lib/styles/theme.css"
+				},
+				{
+					"path": "src/lib/styles/typography.css",
+					"type": "registry:file",
+					"target": "src/lib/styles/typography.css"
+				},
+				{
+					"path": "src/lib/styles/globals.css",
+					"type": "registry:file",
+					"target": "src/lib/styles/globals.css"
+				},
+				{
+					"path": "src/lib/theme/theme.svelte.ts",
+					"type": "registry:hook"
+				}
+			]
+		},
+		{
+			"name": "toggle",
+			"title": "Toggle",
+			"type": "registry:ui",
+			"description": "Untitled UI toggle.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/toggle/toggle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/toggle/toggle-base.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/toggle/toggle.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/toggle/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "tooltip",
+			"title": "Tooltip",
+			"type": "registry:ui",
+			"description": "Untitled UI tooltip.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/tooltip/tooltip.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tooltip/tooltip-trigger.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tooltip/tooltip-context.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tooltip/tooltip.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tooltip/placement.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/tooltip/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		}
+	]
+}

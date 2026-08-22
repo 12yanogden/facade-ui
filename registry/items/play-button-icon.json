@@ -1,0 +1,18 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "play-button-icon",
+	"title": "Play button icon",
+	"type": "registry:ui",
+	"description": "Untitled UI play/pause overlay button.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/play-button-icon/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/play-button-icon/play-button-icon.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

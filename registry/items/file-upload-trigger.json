@@ -1,0 +1,18 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "file-upload-trigger",
+	"title": "File upload trigger",
+	"type": "registry:ui",
+	"description": "Untitled UI file upload trigger.",
+	"registryDependencies": ["local:button", "local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/file-upload-trigger/file-upload-trigger.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/file-upload-trigger/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

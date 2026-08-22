@@ -1,0 +1,23 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "slider",
+	"title": "Slider",
+	"type": "registry:ui",
+	"description": "Untitled UI slider.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/slider/slider.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/slider/slider.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/slider/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

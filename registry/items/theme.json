@@ -1,0 +1,29 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "theme",
+	"title": "Theme tokens",
+	"type": "registry:theme",
+	"description": "Untitled UI Tailwind v4 theme, typography, and globals (including .dark-mode).",
+	"dependencies": ["@fontsource-variable/inter", "tailwindcss-animate", "@tailwindcss/typography"],
+	"files": [
+		{
+			"path": "src/lib/styles/theme.css",
+			"type": "registry:file",
+			"target": "src/lib/styles/theme.css"
+		},
+		{
+			"path": "src/lib/styles/typography.css",
+			"type": "registry:file",
+			"target": "src/lib/styles/typography.css"
+		},
+		{
+			"path": "src/lib/styles/globals.css",
+			"type": "registry:file",
+			"target": "src/lib/styles/globals.css"
+		},
+		{
+			"path": "src/lib/theme/theme.svelte.ts",
+			"type": "registry:hook"
+		}
+	]
+}

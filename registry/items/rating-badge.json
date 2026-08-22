@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "rating-badge",
+	"title": "Rating badge",
+	"type": "registry:ui",
+	"description": "Untitled UI wreath rating badge.",
+	"registryDependencies": ["local:rating-stars", "local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/rating-badge/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-badge/rating-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-badge/wreath.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "integration-icons",
+	"title": "Integration icons",
+	"type": "registry:ui",
+	"description": "Untitled UI product integration icons.",
+	"registryDependencies": [],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/integration-icons/bolt-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/chatgpt-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/claude-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/cursor-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/figma-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/gemini-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/github-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/grok-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/lovable-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/nextjs-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/perplexity-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/react-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/replit-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/tailwind-css-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/v0-icon.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/integration-icons/vite-icon.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "tooltip",
+	"title": "Tooltip",
+	"type": "registry:ui",
+	"description": "Untitled UI tooltip.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/tooltip/tooltip.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/tooltip-trigger.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/tooltip-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/tooltip.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/placement.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/tooltip/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

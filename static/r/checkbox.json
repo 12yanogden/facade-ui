@@ -1,0 +1,35 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "checkbox",
+	"title": "Checkbox",
+	"type": "registry:ui",
+	"description": "Untitled UI checkbox.",
+	"dependencies": [
+		"bits-ui"
+	],
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/checkbox/checkbox.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { Checkbox as CheckboxPrimitive } from 'bits-ui';\n\timport type { CheckboxRootProps } from 'bits-ui';\n\timport { cx } from '$lib/utils/cx';\n\timport CheckboxBase from './checkbox-base.svelte';\n\timport { styles, type CheckboxSize } from './checkbox.styles';\n\n\ttype Props = {\n\t\tsize?: CheckboxSize;\n\t\tlabel?: string;\n\t\thint?: string;\n\t\tisDisabled?: boolean;\n\t\tisIndeterminate?: boolean;\n\t\tchecked?: boolean;\n\t\tclass?: string;\n\t} & Omit<\n\t\tCheckboxRootProps,\n\t\t'checked' | 'indeterminate' | 'disabled' | 'children' | 'child' | 'class'\n\t>;\n\n\tlet {\n\t\tsize = 'sm',\n\t\tlabel,\n\t\thint,\n\t\tisDisabled = false,\n\t\tisIndeterminate = $bindable(false),\n\t\tchecked = $bindable(false),\n\t\tclass: className,\n\t\t...rest\n\t}: Props = $props();\n</script>\n\n<CheckboxPrimitive.Root\n\t{...rest}\n\tbind:checked\n\tbind:indeterminate={isIndeterminate}\n\tdisabled={isDisabled}\n\tclass={cx(\n\t\t'group relative flex appearance-none items-start border-0 bg-transparent p-0 text-left outline-none',\n\t\tisDisabled && 'cursor-not-allowed',\n\t\tstyles.sizes[size].root,\n\t\tclassName\n\t)}\n>\n\t{#snippet children({ checked, indeterminate })}\n\t\t<CheckboxBase\n\t\t\t{size}\n\t\t\tisSelected={checked}\n\t\t\tisIndeterminate={indeterminate}\n\t\t\t{isDisabled}\n\t\t\tclass={label || hint ? 'mt-0.5' : ''}\n\t\t/>\n\t\t{#if label || hint}\n\t\t\t<div class={cx('inline-flex flex-col', styles.sizes[size].textWrapper)}>\n\t\t\t\t{#if label}\n\t\t\t\t\t<p class={cx('text-secondary select-none', styles.sizes[size].label)}>{label}</p>\n\t\t\t\t{/if}\n\t\t\t\t{#if hint}\n\t\t\t\t\t<span class={cx('text-tertiary', styles.sizes[size].hint)}>{hint}</span>\n\t\t\t\t{/if}\n\t\t\t</div>\n\t\t{/if}\n\t{/snippet}\n</CheckboxPrimitive.Root>\n"
+		},
+		{
+			"path": "src/lib/components/base/checkbox/checkbox-base.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { cx } from '$lib/utils/cx';\n\timport { styles, type CheckboxSize } from './checkbox.styles';\n\n\tlet {\n\t\tsize = 'sm',\n\t\tclass: className,\n\t\tisFocusVisible = false,\n\t\tisSelected = false,\n\t\tisDisabled = false,\n\t\tisIndeterminate = false\n\t}: {\n\t\tsize?: CheckboxSize;\n\t\tclass?: string;\n\t\tisFocusVisible?: boolean;\n\t\tisSelected?: boolean;\n\t\tisDisabled?: boolean;\n\t\tisIndeterminate?: boolean;\n\t} = $props();\n\n\tlet dataState = $derived(\n\t\tisIndeterminate ? 'indeterminate' : isSelected ? 'checked' : 'unchecked'\n\t);\n</script>\n\n<div\n\tdata-state={dataState}\n\tdata-disabled={isDisabled ? '' : undefined}\n\tclass={cx(\n\t\tstyles.common.box,\n\t\tstyles.sizes[size].box,\n\t\tisFocusVisible && 'outline-2 outline-offset-2 outline-focus-ring',\n\t\tclassName\n\t)}\n>\n\t<svg\n\t\taria-hidden=\"true\"\n\t\tviewBox=\"0 0 14 14\"\n\t\tfill=\"none\"\n\t\tclass={cx(styles.common.dash, styles.sizes[size].icon, isIndeterminate && 'opacity-100')}\n\t>\n\t\t<path\n\t\t\td=\"M2.91675 7H11.0834\"\n\t\t\tstroke=\"currentColor\"\n\t\t\tstroke-width=\"2\"\n\t\t\tstroke-linecap=\"round\"\n\t\t\tstroke-linejoin=\"round\"\n\t\t/>\n\t</svg>\n\n\t<svg\n\t\taria-hidden=\"true\"\n\t\tviewBox=\"0 0 14 14\"\n\t\tfill=\"none\"\n\t\tclass={cx(\n\t\t\tstyles.common.check,\n\t\t\tstyles.sizes[size].icon,\n\t\t\tisSelected && !isIndeterminate && 'opacity-100'\n\t\t)}\n\t>\n\t\t<path\n\t\t\td=\"M11.6666 3.5L5.24992 9.91667L2.33325 7\"\n\t\t\tstroke=\"currentColor\"\n\t\t\tstroke-width=\"2\"\n\t\t\tstroke-linecap=\"round\"\n\t\t\tstroke-linejoin=\"round\"\n\t\t/>\n\t</svg>\n</div>\n"
+		},
+		{
+			"path": "src/lib/components/base/checkbox/checkbox.styles.ts",
+			"type": "registry:ui",
+			"content": "import { sortCx } from '$lib/utils/sort-cx';\n\nexport type CheckboxSize = 'sm' | 'md';\n\n/**\n * Untitled UI checkbox class strings (MIT).\n * Ported from untitleduico/react `components/base/checkbox/checkbox.tsx`.\n */\nexport const styles = sortCx({\n\tcommon: {\n\t\tbox: [\n\t\t\t'relative flex size-4 shrink-0 cursor-pointer appearance-none items-center justify-center rounded bg-primary ring-1 ring-primary ring-inset',\n\t\t\t'data-checked:bg-brand-solid data-checked:ring-brand-solid',\n\t\t\t'data-indeterminate:bg-brand-solid data-indeterminate:ring-brand-solid',\n\t\t\t'bits-disabled:cursor-not-allowed bits-disabled:opacity-50 bits-disabled:data-unchecked:bg-tertiary',\n\t\t\t'group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-focus-ring'\n\t\t].join(' '),\n\t\tdash: 'pointer-events-none absolute h-3 w-2.5 text-fg-white opacity-0 transition-inherit-all',\n\t\tcheck: 'pointer-events-none absolute size-3 text-fg-white opacity-0 transition-inherit-all'\n\t},\n\tsizes: {\n\t\tsm: {\n\t\t\tbox: '',\n\t\t\ticon: '',\n\t\t\troot: 'gap-2',\n\t\t\ttextWrapper: '',\n\t\t\tlabel: 'text-sm font-medium',\n\t\t\thint: 'text-sm'\n\t\t},\n\t\tmd: {\n\t\t\tbox: 'size-5 rounded-md',\n\t\t\ticon: 'size-3.5',\n\t\t\troot: 'gap-3',\n\t\t\ttextWrapper: 'gap-0.5',\n\t\t\tlabel: 'text-md font-medium',\n\t\t\thint: 'text-md'\n\t\t}\n\t}\n});\n"
+		},
+		{
+			"path": "src/lib/components/base/checkbox/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as Checkbox } from './checkbox.svelte';\nexport { default as CheckboxBase } from './checkbox-base.svelte';\nexport { styles as checkboxStyles } from './checkbox.styles';\nexport type { CheckboxSize } from './checkbox.styles';\n"
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"name": "facade-ui",
+	"version": "0.0.1",
+	"description": "Copy Facade UI components and Untitled UI tokens into a SvelteKit app.",
+	"type": "module",
+	"bin": {
+		"facade-ui": "./bin/facade-ui.js"
+	},
+	"license": "Apache-2.0"
+}

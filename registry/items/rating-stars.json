@@ -1,0 +1,26 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "rating-stars",
+	"title": "Rating stars",
+	"type": "registry:ui",
+	"description": "Untitled UI star rating with partial fill.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/rating-stars/get-star-progress.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-stars/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-stars/rating-stars.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/rating-stars/star-icon.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

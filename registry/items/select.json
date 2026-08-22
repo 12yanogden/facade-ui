@@ -1,0 +1,47 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "select",
+	"title": "Select",
+	"type": "registry:ui",
+	"description": "Untitled UI select.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:form", "local:cx", "local:avatar"],
+	"files": [
+		{
+			"path": "src/lib/components/base/select/select.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select-item.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select-native.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/select-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/types.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/chevron-down.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/check.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

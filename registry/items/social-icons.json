@@ -1,0 +1,102 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "social-icons",
+	"title": "Social icons",
+	"type": "registry:ui",
+	"description": "Untitled UI social brand icons.",
+	"registryDependencies": [],
+	"files": [
+		{
+			"path": "src/lib/components/foundations/social-icons/angel-list.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/apple.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/clubhouse.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/discord.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/dribbble.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/facebook.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/figma.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/github.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/google.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/index.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/instagram.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/layers.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/linkedin.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/pinterest.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/reddit.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/signal.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/snapchat.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/telegram.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/tiktok.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/tumblr.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/twitter.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/x.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/foundations/social-icons/youtube.svelte",
+			"type": "registry:ui"
+		}
+	]
+}

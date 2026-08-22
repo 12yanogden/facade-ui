@@ -1,0 +1,35 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "toggle",
+	"title": "Toggle",
+	"type": "registry:ui",
+	"description": "Untitled UI toggle.",
+	"dependencies": [
+		"bits-ui"
+	],
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/toggle/toggle.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { Switch } from 'bits-ui';\n\timport type { SwitchRootProps } from 'bits-ui';\n\timport { cx } from '$lib/utils/cx';\n\timport ToggleBase from './toggle-base.svelte';\n\timport { styles, thumbTransition, type ToggleSize } from './toggle.styles';\n\n\ttype Props = {\n\t\tsize?: ToggleSize;\n\t\tslim?: boolean;\n\t\tlabel?: string;\n\t\thint?: string;\n\t\tisDisabled?: boolean;\n\t\tchecked?: boolean;\n\t\tclass?: string;\n\t} & Omit<SwitchRootProps, 'checked' | 'disabled' | 'children' | 'child' | 'class'>;\n\n\tlet {\n\t\tsize = 'sm',\n\t\tslim = false,\n\t\tlabel,\n\t\thint,\n\t\tisDisabled = false,\n\t\tchecked = $bindable(false),\n\t\tclass: className,\n\t\t...rest\n\t}: Props = $props();\n</script>\n\n<Switch.Root\n\t{...rest}\n\tbind:checked\n\tdisabled={isDisabled}\n\tclass={cx(\n\t\t'group relative flex w-max appearance-none items-start border-0 bg-transparent p-0 text-left outline-none',\n\t\tisDisabled && 'cursor-not-allowed',\n\t\tstyles.sizes[size].root,\n\t\tclassName\n\t)}\n>\n\t{#snippet children({ checked })}\n\t\t<ToggleBase {size} {slim} isSelected={checked} {isDisabled} class={slim ? 'mt-0.5' : ''}>\n\t\t\t{#snippet thumb({ class: thumbClass })}\n\t\t\t\t<Switch.Thumb class={thumbClass} style=\"transition: {thumbTransition}\" />\n\t\t\t{/snippet}\n\t\t</ToggleBase>\n\n\t\t{#if label || hint}\n\t\t\t<div class={cx('flex flex-col', styles.sizes[size].textWrapper)}>\n\t\t\t\t{#if label}\n\t\t\t\t\t<p class={cx('text-secondary select-none', styles.sizes[size].label)}>{label}</p>\n\t\t\t\t{/if}\n\t\t\t\t{#if hint}\n\t\t\t\t\t<span class={cx('text-tertiary', styles.sizes[size].hint)}>{hint}</span>\n\t\t\t\t{/if}\n\t\t\t</div>\n\t\t{/if}\n\t{/snippet}\n</Switch.Root>\n"
+		},
+		{
+			"path": "src/lib/components/base/toggle/toggle-base.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport type { Snippet } from 'svelte';\n\timport { cx } from '$lib/utils/cx';\n\timport { styles, thumbTransition, type ToggleSize } from './toggle.styles';\n\n\tlet {\n\t\tsize = 'sm',\n\t\tslim = false,\n\t\tclass: className,\n\t\tisHovered = false,\n\t\tisFocusVisible = false,\n\t\tisSelected = false,\n\t\tisDisabled = false,\n\t\tthumb\n\t}: {\n\t\tsize?: ToggleSize;\n\t\tslim?: boolean;\n\t\tclass?: string;\n\t\tisHovered?: boolean;\n\t\tisFocusVisible?: boolean;\n\t\tisSelected?: boolean;\n\t\tisDisabled?: boolean;\n\t\tthumb?: Snippet<[{ class: string }]>;\n\t} = $props();\n\n\tlet dataState = $derived(isSelected ? 'checked' : 'unchecked');\n\tlet trackClass = $derived(\n\t\tcx(\n\t\t\tstyles.common.track,\n\t\t\tslim && styles.common.slimTrack,\n\t\t\tslim ? styles.sizes[size].slimTrack : styles.sizes[size].track,\n\t\t\tisSelected && isHovered && 'bg-brand-solid_hover',\n\t\t\tisFocusVisible && 'outline-2 outline-offset-2',\n\t\t\tclassName\n\t\t)\n\t);\n\tlet thumbClass = $derived(\n\t\tcx(\n\t\t\tstyles.common.thumb,\n\t\t\tslim && styles.common.slimThumb,\n\t\t\tslim ? styles.sizes[size].slimThumb : styles.sizes[size].thumb,\n\t\t\tslim && isSelected && isHovered && 'border-toggle-slim-border_pressed-hover'\n\t\t)\n\t);\n</script>\n\n<div data-state={dataState} data-disabled={isDisabled ? '' : undefined} class={trackClass}>\n\t{#if thumb}\n\t\t{@render thumb({ class: thumbClass })}\n\t{:else}\n\t\t<div data-state={dataState} style:transition={thumbTransition} class={thumbClass}></div>\n\t{/if}\n</div>\n"
+		},
+		{
+			"path": "src/lib/components/base/toggle/toggle.styles.ts",
+			"type": "registry:ui",
+			"content": "import { sortCx } from '$lib/utils/sort-cx';\n\nexport type ToggleSize = 'sm' | 'md';\n\n/**\n * Untitled UI toggle class strings (MIT).\n * Ported from untitleduico/react `components/base/toggle/toggle.tsx`.\n */\nexport const styles = sortCx({\n\tcommon: {\n\t\ttrack: [\n\t\t\t'cursor-pointer rounded-full bg-tertiary ring-[0.5px] ring-secondary outline-focus-ring transition duration-150 ease-linear ring-inset',\n\t\t\t'data-checked:bg-brand-solid data-checked:group-hover:bg-brand-solid_hover',\n\t\t\t'bits-disabled:cursor-not-allowed bits-disabled:opacity-50',\n\t\t\t'group-focus-visible:outline-2 group-focus-visible:outline-offset-2'\n\t\t].join(' '),\n\t\tthumb: 'rounded-full bg-fg-white shadow-sm',\n\t\tslimTrack: 'ring-1 data-checked:ring-transparent',\n\t\tslimThumb:\n\t\t\t'shadow-xs border border-toggle-border data-checked:border-toggle-slim-border_pressed data-checked:group-hover:border-toggle-slim-border_pressed-hover'\n\t},\n\tsizes: {\n\t\tsm: {\n\t\t\ttrack: 'h-5 w-9 p-0.5',\n\t\t\tthumb: 'size-4 data-checked:translate-x-4',\n\t\t\tslimTrack: 'h-4 w-8',\n\t\t\tslimThumb: 'size-4 data-checked:translate-x-4',\n\t\t\troot: 'gap-2',\n\t\t\ttextWrapper: '',\n\t\t\tlabel: 'text-sm font-medium',\n\t\t\thint: 'text-sm'\n\t\t},\n\t\tmd: {\n\t\t\ttrack: 'h-6 w-11 p-0.5',\n\t\t\tthumb: 'size-5 data-checked:translate-x-5',\n\t\t\tslimTrack: 'h-5 w-10',\n\t\t\tslimThumb: 'size-5 data-checked:translate-x-5',\n\t\t\troot: 'gap-3',\n\t\t\ttextWrapper: 'gap-0.5',\n\t\t\tlabel: 'text-md font-medium',\n\t\t\thint: 'text-md'\n\t\t}\n\t}\n});\n\nexport const thumbTransition =\n\t'transform 0.15s ease-in-out, translate 0.15s ease-in-out, border-color 0.1s linear, background-color 0.1s linear';\n"
+		},
+		{
+			"path": "src/lib/components/base/toggle/index.ts",
+			"type": "registry:ui",
+			"content": "export { default as Toggle } from './toggle.svelte';\nexport { default as ToggleBase } from './toggle-base.svelte';\nexport { styles as toggleStyles } from './toggle.styles';\nexport type { ToggleSize } from './toggle.styles';\n"
+		}
+	]
+}

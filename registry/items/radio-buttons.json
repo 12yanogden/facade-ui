@@ -1,0 +1,35 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "radio-buttons",
+	"title": "Radio buttons",
+	"type": "registry:ui",
+	"description": "Untitled UI radio buttons.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-button-base.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-group-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-buttons.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

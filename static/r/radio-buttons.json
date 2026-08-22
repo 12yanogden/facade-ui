@@ -1,0 +1,45 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "radio-buttons",
+	"title": "Radio buttons",
+	"type": "registry:ui",
+	"description": "Untitled UI radio buttons.",
+	"dependencies": [
+		"bits-ui"
+	],
+	"registryDependencies": [
+		"./cx.json"
+	],
+	"files": [
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-group.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { RadioGroup as RadioGroupPrimitive } from 'bits-ui';\n\timport type { RadioGroupRootProps } from 'bits-ui';\n\timport type { Snippet } from 'svelte';\n\timport { cx } from '$lib/utils/cx';\n\timport { setRadioGroupContext } from './radio-group-context';\n\timport { styles, type RadioSize } from './radio-buttons.styles';\n\n\ttype Props = {\n\t\tsize?: RadioSize;\n\t\tisDisabled?: boolean;\n\t\tvalue?: string;\n\t\tclass?: string;\n\t\tchildren?: Snippet;\n\t} & Omit<RadioGroupRootProps, 'value' | 'disabled' | 'children' | 'child' | 'class'>;\n\n\tlet {\n\t\tsize = 'sm',\n\t\tisDisabled = false,\n\t\tvalue = $bindable(''),\n\t\tclass: className,\n\t\tchildren,\n\t\t...rest\n\t}: Props = $props();\n\n\tsetRadioGroupContext({\n\t\tget size() {\n\t\t\treturn size;\n\t\t}\n\t});\n</script>\n\n<RadioGroupPrimitive.Root\n\t{...rest}\n\tbind:value\n\tdisabled={isDisabled}\n\tclass={cx(styles.common.group, className)}\n>\n\t{@render children?.()}\n</RadioGroupPrimitive.Root>\n"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-button.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { RadioGroup as RadioGroupPrimitive } from 'bits-ui';\n\timport type { RadioGroupItemProps } from 'bits-ui';\n\timport { cx } from '$lib/utils/cx';\n\timport RadioButtonBase from './radio-button-base.svelte';\n\timport { getRadioGroupContext } from './radio-group-context';\n\timport { styles, type RadioSize } from './radio-buttons.styles';\n\n\ttype Props = {\n\t\tsize?: RadioSize;\n\t\tlabel?: string;\n\t\thint?: string;\n\t\tisDisabled?: boolean;\n\t\tclass?: string;\n\t} & Omit<RadioGroupItemProps, 'disabled' | 'children' | 'child' | 'class'>;\n\n\tlet { size = 'sm', label, hint, isDisabled = false, class: className, ...rest }: Props = $props();\n\n\tconst group = getRadioGroupContext();\n\tlet resolvedSize = $derived(group?.size ?? size);\n</script>\n\n<RadioGroupPrimitive.Item\n\t{...rest}\n\tdisabled={isDisabled}\n\tclass={cx(\n\t\t'group relative flex appearance-none items-start border-0 bg-transparent p-0 text-left outline-none',\n\t\tisDisabled && 'cursor-not-allowed',\n\t\tstyles.sizes[resolvedSize].root,\n\t\tclassName\n\t)}\n>\n\t{#snippet children({ checked })}\n\t\t<RadioButtonBase\n\t\t\tsize={resolvedSize}\n\t\t\tisSelected={checked}\n\t\t\t{isDisabled}\n\t\t\tclass={label || hint ? 'mt-0.5' : ''}\n\t\t/>\n\t\t{#if label || hint}\n\t\t\t<div class={cx('inline-flex flex-col', styles.sizes[resolvedSize].textWrapper)}>\n\t\t\t\t{#if label}\n\t\t\t\t\t<p class={cx('text-secondary select-none', styles.sizes[resolvedSize].label)}>{label}</p>\n\t\t\t\t{/if}\n\t\t\t\t{#if hint}\n\t\t\t\t\t<span class={cx('text-tertiary', styles.sizes[resolvedSize].hint)}>{hint}</span>\n\t\t\t\t{/if}\n\t\t\t</div>\n\t\t{/if}\n\t{/snippet}\n</RadioGroupPrimitive.Item>\n"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-button-base.svelte",
+			"type": "registry:ui",
+			"content": "<script lang=\"ts\">\n\timport { cx } from '$lib/utils/cx';\n\timport { styles, type RadioSize } from './radio-buttons.styles';\n\n\tlet {\n\t\tsize = 'sm',\n\t\tclass: className,\n\t\tisFocusVisible = false,\n\t\tisSelected = false,\n\t\tisDisabled = false\n\t}: {\n\t\tsize?: RadioSize;\n\t\tclass?: string;\n\t\tisFocusVisible?: boolean;\n\t\tisSelected?: boolean;\n\t\tisDisabled?: boolean;\n\t} = $props();\n\n\tlet dataState = $derived(isSelected ? 'checked' : 'unchecked');\n</script>\n\n<div\n\tdata-state={dataState}\n\tdata-disabled={isDisabled ? '' : undefined}\n\tclass={cx(\n\t\tstyles.common.box,\n\t\tstyles.sizes[size].box,\n\t\tisFocusVisible && 'outline-2 outline-offset-2 outline-focus-ring',\n\t\tclassName\n\t)}\n>\n\t<div class={cx(styles.common.dot, styles.sizes[size].dot, isSelected && 'opacity-100')}></div>\n</div>\n"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-group-context.ts",
+			"type": "registry:ui",
+			"content": "import { getContext, hasContext, setContext } from 'svelte';\nimport type { RadioSize } from './radio-buttons.styles';\n\nconst KEY = Symbol('facade-ui.radio-group');\n\nexport type RadioGroupContextValue = {\n\tsize: RadioSize;\n};\n\nexport function setRadioGroupContext(value: RadioGroupContextValue) {\n\tsetContext(KEY, value);\n}\n\nexport function getRadioGroupContext(): RadioGroupContextValue | undefined {\n\treturn hasContext(KEY) ? getContext(KEY) : undefined;\n}\n"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/radio-buttons.styles.ts",
+			"type": "registry:ui",
+			"content": "import { sortCx } from '$lib/utils/sort-cx';\n\nexport type RadioSize = 'sm' | 'md';\n\n/**\n * Untitled UI radio button class strings (MIT).\n * Ported from untitleduico/react `components/base/radio-buttons/radio-buttons.tsx`.\n */\nexport const styles = sortCx({\n\tcommon: {\n\t\tbox: [\n\t\t\t'flex size-4 shrink-0 cursor-pointer appearance-none items-center justify-center rounded-full bg-primary ring-1 ring-primary ring-inset',\n\t\t\t'data-checked:bg-brand-solid data-checked:ring-brand-solid',\n\t\t\t'bits-disabled:cursor-not-allowed bits-disabled:opacity-50 bits-disabled:data-unchecked:bg-tertiary',\n\t\t\t'group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-focus-ring'\n\t\t].join(' '),\n\t\tdot: 'size-1.5 rounded-full bg-fg-white opacity-0 transition-inherit-all',\n\t\tgroup: 'flex flex-col gap-4'\n\t},\n\tsizes: {\n\t\tsm: {\n\t\t\tbox: '',\n\t\t\tdot: '',\n\t\t\troot: 'gap-2',\n\t\t\ttextWrapper: '',\n\t\t\tlabel: 'text-sm font-medium',\n\t\t\thint: 'text-sm'\n\t\t},\n\t\tmd: {\n\t\t\tbox: 'size-5',\n\t\t\tdot: 'size-2',\n\t\t\troot: 'gap-3',\n\t\t\ttextWrapper: 'gap-0.5',\n\t\t\tlabel: 'text-md font-medium',\n\t\t\thint: 'text-md'\n\t\t}\n\t}\n});\n"
+		},
+		{
+			"path": "src/lib/components/base/radio-buttons/index.ts",
+			"type": "registry:ui",
+			"content": "import RadioButton from './radio-button.svelte';\nimport RadioGroup from './radio-group.svelte';\n\nexport { default as RadioButton } from './radio-button.svelte';\nexport { default as Radio } from './radio-button.svelte';\nexport { default as RadioButtonBase } from './radio-button-base.svelte';\nexport { default as RadioBase } from './radio-button-base.svelte';\nexport { default as RadioGroup } from './radio-group.svelte';\nexport { styles as radioButtonStyles } from './radio-buttons.styles';\nexport type { RadioSize } from './radio-buttons.styles';\n\nexport default Object.assign(RadioGroup, { Button: RadioButton, Item: RadioButton });\n"
+		}
+	]
+}

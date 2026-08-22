@@ -1,0 +1,42 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "input",
+	"title": "Input",
+	"type": "registry:ui",
+	"description": "Untitled UI input and input group.",
+	"registryDependencies": ["local:form", "local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/input/input.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-base.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-group.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-prefix.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/text-field.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/text-field-context.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}
