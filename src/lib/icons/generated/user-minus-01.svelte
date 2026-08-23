@@ -1,0 +1,12 @@
+<script lang="ts">
+	import type { IconProps } from '$lib/icons/types';
+	import Icon from '../icon.svelte';
+
+	let { class: className, 'data-icon': dataIcon }: IconProps = $props();
+</script>
+
+<Icon class={className} data-icon={dataIcon}>
+	<path
+		d="M16 18h6m-10-2.5H7.5c-1.396 0-2.093 0-2.661.172a4 4 0 0 0-2.667 2.667C2 18.907 2 19.604 2 21M14.5 7.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Z"
+	/>
+</Icon>

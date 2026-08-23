@@ -1,19 +1,26 @@
+<script lang="ts">
+	import { discoverComponentNav, formatNavGroup, groupNav } from '$lib/docs/nav';
+
+	const catalog = groupNav(discoverComponentNav());
+</script>
+
 <svelte:head>
 	<title>Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
+<div class="mx-auto max-w-5xl">
 	<h1 class="text-display-sm font-semibold text-primary">Facade UI</h1>
-	<p class="mt-4 text-tertiary">
+	<p class="mt-4 max-w-3xl text-tertiary">
 		Untitled UI visual tokens, Bits UI behavior, and a copy-paste registry — ported to Svelte 5.
 		This repo is the source of truth. Consumers copy files with the Facade UI CLI or a
 		shadcn-svelte-compatible registry.
 	</p>
 
-	<ul class="mt-8 flex flex-col gap-3 text-tertiary">
+	<ul class="mt-8 flex max-w-3xl flex-col gap-3 text-tertiary">
 		<li>
 			<strong class="font-semibold text-primary">Untitled UI tokens</strong> — semantic classes like
-			<code class="text-secondary">bg-brand-solid</code> and
+			<code class="text-secondary">bg-brand-solid</code>
+			and
 			<code class="text-secondary">text-secondary</code>, 1:1 with Untitled UI v8.
 		</li>
 		<li>
@@ -26,15 +33,25 @@
 		</li>
 	</ul>
 
-	<div class="mt-10 flex flex-wrap gap-3">
-		<a href="/docs/install" class="text-sm font-semibold text-brand-secondary">Install guide</a>
-		<a href="/docs/theming" class="text-sm font-semibold text-brand-secondary">Theming</a>
-		<a href="/docs/dark-mode" class="text-sm font-semibold text-brand-secondary">Dark mode</a>
-	</div>
-
-	<p class="mt-8 text-tertiary">
-		Open a component from the sidebar, or start with
-		<a href="/components/button" class="font-semibold text-brand-secondary">Button</a>.
-		Each page shows light and dark variants.
+	<p class="mt-8 max-w-3xl text-tertiary">
+		Out of scope: application UI (modals, tables, date pickers, sidebars), marketing sections, page
+		examples, and anything PRO-licensed on untitledui.com.
 	</p>
+
+	{#each catalog as { group, items } (group)}
+		<section class="mt-12">
+			<h2 class="text-lg font-semibold text-primary">{formatNavGroup(group)}</h2>
+			<div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+				{#each items as item (item.href)}
+					<a
+						href={item.href}
+						class="rounded-xl border border-secondary bg-primary p-5 transition duration-100 ease-linear hover:bg-primary_hover"
+					>
+						<h3 class="text-sm font-semibold text-primary">{item.label}</h3>
+						<p class="mt-1 text-sm text-tertiary">{item.href}</p>
+					</a>
+				{/each}
+			</div>
+		</section>
+	{/each}
 </div>

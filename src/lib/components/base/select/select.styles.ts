@@ -144,6 +144,16 @@ export const styles = sortCx({
 		searchField: 'flex items-center',
 		searchInput:
 			'w-full appearance-none bg-transparent text-primary caret-alpha-black/90 outline-hidden placeholder:text-placeholder',
+		comboTrigger:
+			'relative flex w-full items-center gap-2 rounded-lg bg-primary shadow-xs ring-1 ring-primary outline-hidden transition-shadow duration-100 ease-linear ring-inset *:data-icon:shrink-0 *:data-icon:text-fg-quaternary',
+		comboInput:
+			'z-10 w-full appearance-none bg-transparent text-transparent caret-alpha-black/90 placeholder:text-placeholder focus:outline-hidden disabled:cursor-not-allowed',
+		comboOverlay: 'absolute top-1/2 z-0 inline-flex w-full -translate-y-1/2 truncate',
+		comboSupporting: '-ml-0.75 text-tertiary',
+		shortcutWrap:
+			'absolute inset-y-0.5 right-0.5 z-10 hidden items-center rounded-r-[inherit] bg-linear-to-r from-transparent to-bg-primary to-40% pl-8 md:flex',
+		shortcutKey:
+			'pointer-events-none rounded px-1 py-px text-xs font-medium text-quaternary ring-1 ring-secondary select-none ring-inset',
 		footer: 'flex items-center justify-between border-t border-secondary p-3',
 		empty: 'flex flex-col items-center gap-3 px-4 py-4',
 		emptyCopy: 'flex flex-col items-center gap-0.5 text-center text-sm',

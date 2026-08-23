@@ -1,0 +1,23 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "pin-input",
+	"title": "Pin input",
+	"type": "registry:ui",
+	"description": "Untitled UI verification code inputs.",
+	"dependencies": ["bits-ui"],
+	"registryDependencies": ["local:form", "local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/pin-input/pin-input.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/pin-input/pin-input.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/pin-input/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

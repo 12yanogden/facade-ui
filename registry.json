@@ -156,6 +156,35 @@
 			]
 		},
 		{
+			"name": "button-utility",
+			"title": "Button utility",
+			"type": "registry:ui",
+			"description": "Untitled UI utility button and close button.",
+			"registryDependencies": [
+				"./cx.json",
+				"./tooltip.json",
+				"./icons.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/button-utility/button-utility.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-utility/close-button.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-utility/button-utility.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/button-utility/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
 			"name": "checkbox",
 			"title": "Checkbox",
 			"type": "registry:ui",
@@ -398,13 +427,4762 @@
 			]
 		},
 		{
+			"name": "icons",
+			"title": "Icons",
+			"type": "registry:ui",
+			"description": "Untitled UI free line icons as Svelte wrappers. Import PascalCase names from $lib/icons; do not import @untitledui/icons at runtime.",
+			"files": [
+				{
+					"path": "src/lib/icons/icon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/types.ts",
+					"type": "registry:lib"
+				},
+				{
+					"path": "src/lib/icons/index.ts",
+					"type": "registry:lib"
+				},
+				{
+					"path": "src/lib/icons/help-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/placeholder.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/activity.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/activity-heart.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/airplay.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/airpods.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alarm-clock.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alarm-clock-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alarm-clock-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alarm-clock-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alarm-clock-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alert-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alert-hexagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alert-octagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alert-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/alert-triangle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-bottom-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-bottom-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-center.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-horizontal-centre-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-horizontal-centre-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-justify.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-left-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-left-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-right-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-right-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-top-arrow-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-top-arrow-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-vertical-center-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/align-vertical-center-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/anchor.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-alert.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-dots.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-heart.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-info.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-question.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/annotation-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/announcement-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/announcement-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/announcement-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/archive.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-block-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-block-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-block-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-block-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-down-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-down-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-up-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-broken-up-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-down-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-down-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-up-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-circle-up-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-down-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-down-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-down-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-down-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-up-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-narrow-up-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-next.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-previous.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-down-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-down-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-up-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-square-up-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-up-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrow-up-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrows-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrows-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrows-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrows-triangle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/arrows-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/asterisk-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/asterisk-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/at-sign.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/atom-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/atom-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/attachment-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/attachment-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/award-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/award-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/award-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/award-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/award-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/backpack.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bank.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bank-note-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bank-note-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bank-note-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-07.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-08.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-09.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-10.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-11.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-12.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-circle-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-circle-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-circle-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-chart-square-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bar-line-chart.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/battery-charging-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/battery-charging-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/battery-empty.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/battery-full.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/battery-low.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/battery-mid.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/beaker-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/beaker-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-off-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-off-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-off-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-ringing-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-ringing-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-ringing-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bell-ringing-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bezier-curve-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bezier-curve-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bezier-curve-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bluetooth-connect.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bluetooth-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bluetooth-on.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bluetooth-signal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bold-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bold-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bold-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/book-closed.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/book-open-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/book-open-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bookmark.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bookmark-add.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bookmark-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bookmark-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bookmark-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/box.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets-ellipses.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets-slash.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brackets-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/briefcase-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/briefcase-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/browser.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brush-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brush-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/brush-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-07.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/building-08.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/bus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calculator.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-check-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-check-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-date.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-heart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-heart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-minus-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-minus-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-plus-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/calendar-plus-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/camera-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/camera-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/camera-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/camera-lens.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/camera-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/camera-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/car-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/car-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/certificate-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/certificate-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chart-breakout-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chart-breakout-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-circle-broken.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-done-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-done-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-heart.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-square-broken.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-verified-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-verified-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/check-verified-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-down-double.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-left-double.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-next.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-next-double.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-previous.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-previous-double.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-right-double.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-selector-horizontal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-selector-vertical.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chevron-up-double.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/chrome-cast.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/circle-cut.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clapperboard.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard-attachment.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard-download.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clipboard-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-fast-forward.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-refresh.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-rewind.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-snooze.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/clock-stopwatch.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-blank-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-blank-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-lightning.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-moon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-raining-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-raining-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-raining-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-raining-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-raining-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-raining-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-snowing-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-snowing-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-sun-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-sun-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cloud-sun-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-browser.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-circle-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-circle-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-circle-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-snippet-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-snippet-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-square-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/code-square-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/codepen.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-hand.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-stacked-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-stacked-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-stacked-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-stacked-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-swap-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/coins-swap-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/colors.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/colors-1.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/columns-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/columns-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/columns-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/command.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/compass.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/compass-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/compass-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/compass-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/container.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/contrast-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/contrast-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/contrast-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/copy-07.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-down-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-down-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-left-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-left-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-right-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-right-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-up-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/corner-up-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cpu-chip-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cpu-chip-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-download.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-edit.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-lock.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-refresh.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-search.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-shield.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-upload.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/credit-card-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/crop-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/crop-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cryptocurrency-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cryptocurrency-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cryptocurrency-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cryptocurrency-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cube-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cube-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cube-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cube-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cube-outline.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-bitcoin.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-bitcoin-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-dollar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-dollar-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-ethereum.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-ethereum-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-euro.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-euro-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-pound.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-pound-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-ruble.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-ruble-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-rupee.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-rupee-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-yen.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/currency-yen-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-box.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-click-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/cursor-click-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/data.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/database-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/database-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/database-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dataflow-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dataflow-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dataflow-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dataflow-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/delete.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/diamond-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/diamond-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dice-1.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dice-2.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dice-3.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dice-4.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dice-5.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dice-6.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/disc-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/disc-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/distribute-spacing-horizontal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/distribute-spacing-vertical.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/divide-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/divide-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/divide-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/divider.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dotpoints-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dotpoints-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dots-grid.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dots-horizontal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dots-vertical.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/download-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/download-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/download-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/download-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/download-cloud-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/download-cloud-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/drop.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/droplets-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/droplets-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/droplets-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/dropper.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/edit-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/edit-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/edit-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/edit-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/edit-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/equal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/equal-not.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/eraser.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/expand-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/expand-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/expand-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/expand-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/expand-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/expand-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/eye.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/eye-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-content.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-frown.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-happy.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-id.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-id-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-neutral.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-sad.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-smile.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/face-wink.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/fast-backward.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/fast-forward.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/feather.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/figma.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-07.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-attachment-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-attachment-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-attachment-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-attachment-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-attachment-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-check-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-check-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-check-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-code-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-code-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-download-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-download-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-download-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-heart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-heart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-heart-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-lock-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-lock-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-lock-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-minus-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-minus-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-minus-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-plus-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-plus-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-plus-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-question-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-question-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-question-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-search-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-search-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-search-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-shield-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-shield-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-shield-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-x-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-x-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/file-x-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/film-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/film-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/film-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/filter-funnel-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/filter-funnel-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/filter-lines.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/fingerprint-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/fingerprint-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/fingerprint-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/fingerprint-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flag-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flag-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flag-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flag-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flag-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flag-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flash.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flash-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flex-align-bottom.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flex-align-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flex-align-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flex-align-top.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flip-backward.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/flip-forward.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-closed.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-code.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-download.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-lock.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-question.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-search.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-shield.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/folder-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/framer.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/gaming-pad-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/gaming-pad-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/gift-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/gift-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/git-branch-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/git-branch-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/git-commit.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/git-merge.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/git-pull-request.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/glasses-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/glasses-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-slated-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/globe-slated-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/google-chrome.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/graduation-hat-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/graduation-hat-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-blank.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-bottom.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-horizontal-center.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-outer.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-top.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/grid-dots-vertical-center.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hand.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hard-drive.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hash-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hash-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heading-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heading-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heading-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/headphones-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/headphones-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart-hand.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart-hexagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart-octagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart-rounded.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/heart-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hearts.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/help-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/help-octagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/help-octagon-1.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/help-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hexagon-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hexagon-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-line.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/home-smile.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/horizontal-bar-chart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/horizontal-bar-chart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/horizontal-bar-chart-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hourglass-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hourglass-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hourglass-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hurricane-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hurricane-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/hurricane-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-indent-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-indent-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-user-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/image-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/inbox-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/inbox-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/infinity.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/info-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/info-hexagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/info-octagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/info-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/intersect-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/intersect-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/italic-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/italic-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/italic-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/key-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/key-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/keyboard-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/keyboard-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/laptop-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/laptop-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layer-single.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layers-three-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layers-three-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layers-two-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layers-two-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-alt-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-alt-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-alt-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-alt-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-bottom.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-grid-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-grid-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/layout-top.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/left-indent-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/left-indent-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/letter-spacing-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/letter-spacing-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/life-buoy-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/life-buoy-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightbulb-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightbulb-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightbulb-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightbulb-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightbulb-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightning-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lightning-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-down-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-down-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-down-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-down-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-down-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-up-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-up-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-up-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-up-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-chart-up-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/line-height.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-broken-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-broken-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-external-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/link-external-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/list.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/loading-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/loading-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/loading-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-keyhole-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-keyhole-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-unlocked-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-unlocked-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-unlocked-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/lock-unlocked-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-in-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-in-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-in-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-in-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-out-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-out-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-out-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/log-out-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/luggage-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/luggage-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/luggage-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/magic-wand-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/magic-wand-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mail-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mail-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mail-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mail-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mail-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/map-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/map-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mark.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/marker-pin-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/marker-pin-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/marker-pin-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/marker-pin-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/marker-pin-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/marker-pin-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/maximize-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/maximize-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/medical-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/medical-cross.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/medical-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/menu-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/menu-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/menu-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/menu-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/menu-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-alert-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-alert-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-chat-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-chat-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-check-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-check-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-circle-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-circle-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-dots-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-dots-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-heart-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-heart-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-notification-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-notification-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-plus-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-plus-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-question-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-question-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-smile-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-smile-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-square-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-square-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-text-circle-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-text-circle-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-text-square-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-text-square-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-x-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/message-x-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/microphone-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/microphone-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/microphone-off-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/microphone-off-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/microscope.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/minimize-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/minimize-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/minus-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/minus-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/modem-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/modem-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/monitor-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/monitor-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/monitor-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/monitor-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/monitor-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/moon-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/moon-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/moon-eclipse.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/moon-star.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/mouse.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/move.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/music-note-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/music-note-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/music-note-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/navigation-pointer-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/navigation-pointer-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/navigation-pointer-off-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/navigation-pointer-off-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/notification-box.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/notification-message.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/notification-text.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/octagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/package.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/package-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/package-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/package-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/package-search.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/package-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/paint.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/paint-pour.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/palette.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/paperclip.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/paragraph-spacing.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/paragraph-wrap.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/passcode.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/passcode-lock.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/passport.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pause-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pause-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pen-tool-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pen-tool-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pen-tool-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pen-tool-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pencil-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pencil-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pencil-line.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pentagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/percent-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/percent-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/percent-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/perspective-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/perspective-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-call-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-call-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-hang-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-incoming-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-incoming-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-outgoing-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-outgoing-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-pause.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/phone-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pie-chart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pie-chart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pie-chart-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pie-chart-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/piggy-bank-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/piggy-bank-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pilcrow-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pilcrow-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pilcrow-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pin-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/pin-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/placeholder.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/plane.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/play.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/play-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/play-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/plus-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/plus-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/podcast.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/power-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/power-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/power-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/presentation-chart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/presentation-chart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/presentation-chart-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/printer.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/puzzle-piece-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/puzzle-piece-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/qr-code-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/qr-code-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/receipt.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/receipt-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/recording-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/recording-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/recording-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/reflect-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/reflect-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-ccw-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-ccw-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-ccw-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-ccw-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-ccw-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-cw-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-cw-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-cw-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-cw-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/refresh-cw-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/repeat-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/repeat-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/repeat-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/repeat-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/reverse-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/reverse-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/right-indent-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/right-indent-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rocket-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rocket-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/roller-brush.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/route.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rows-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rows-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rows-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rss-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/rss-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/ruler.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/safe.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sale-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sale-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sale-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sale-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/save-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/save-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/save-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scale-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scale-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scale-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scales-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scales-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scan.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scissors-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scissors-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scissors-cut-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/scissors-cut-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/search-lg.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/search-md.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/search-refraction.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/search-sm.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/send-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/send-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/send-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/server-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/server-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/server-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/server-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/server-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/server-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/settings-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/settings-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/settings-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/settings-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/share-07.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-dollar.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-tick.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shield-zap.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shopping-bag-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shopping-bag-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shopping-bag-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shopping-cart-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shopping-cart-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shopping-cart-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shuffle-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/shuffle-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/signal-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/signal-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/signal-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/simcard.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/skew.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/skip-back.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/skip-forward.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/slash-circle-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/slash-circle-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/slash-divider.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/slash-octagon.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sliders-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sliders-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sliders-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sliders-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/snowflake-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/snowflake-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/spacing-height-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/spacing-height-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/spacing-width-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/spacing-width-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speaker-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speaker-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speaker-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speedometer-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speedometer-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speedometer-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/speedometer-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stand.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-06.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/star-07.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stars-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stars-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stars-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sticker-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sticker-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stop.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stop-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/stop-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/strikethrough-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/strikethrough-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/strikethrough-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/subscript.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sun.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sun-setting-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sun-setting-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sun-setting-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sunrise.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/sunset.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/switch-horizontal-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/switch-horizontal-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/switch-vertical-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/switch-vertical-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/table.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tablet-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tablet-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tag-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tag-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tag-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/target-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/target-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/target-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/target-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/target-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/telescope.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/terminal.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/terminal-browser.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/terminal-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/terminal-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/text-input.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thermometer-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thermometer-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thermometer-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thermometer-cold.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thermometer-warm.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thumbs-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/thumbs-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/ticket-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/ticket-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/toggle-01-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/toggle-01-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/toggle-02-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/toggle-02-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/toggle-03-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/toggle-03-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tool-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tool-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/train.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tram.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/transform.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/translate-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/translate-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trash-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trash-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trash-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trash-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trend-down-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trend-down-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trend-up-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trend-up-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/triangle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trophy-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/trophy-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/truck-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/truck-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tv-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tv-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/tv-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/type-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/type-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/type-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/type-strikethrough-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/type-strikethrough-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/umbrella-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/umbrella-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/umbrella-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/underline-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/underline-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/underline-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/upload-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/upload-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/upload-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/upload-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/upload-cloud-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/upload-cloud-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/usb-flash-drive.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-check-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-check-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-down-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-down-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-edit.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-left-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-left-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-minus-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-minus-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-plus-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-plus-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-right-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-right-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-up-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-up-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-x-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/user-x-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-check.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-down.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-edit.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-left.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-right.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-up.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/users-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/variable.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/video-recorder.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/video-recorder-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/virus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/voicemail.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/volume-max.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/volume-min.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/volume-minus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/volume-plus.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/volume-x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wallet-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wallet-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wallet-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wallet-04.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wallet-05.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/watch-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/watch-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/waves.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/webcam-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/webcam-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wifi.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wifi-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wind-01.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wind-02.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/wind-03.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/x.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/x-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/x-close.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/x-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/youtube.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zap.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zap-circle.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zap-fast.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zap-off.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zap-square.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zoom-in.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/icons/generated/zoom-out.svelte",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
 			"name": "input",
 			"title": "Input",
 			"type": "registry:ui",
-			"description": "Untitled UI input and input group.",
+			"description": "Untitled UI input family: text, number, payment, tags, date, and file.",
 			"registryDependencies": [
 				"./form.json",
-				"./cx.json"
+				"./cx.json",
+				"./tooltip.json",
+				"./tags.json",
+				"./button.json",
+				"./file-upload-trigger.json",
+				"./payment-icons.json"
 			],
 			"files": [
 				{
@@ -421,6 +5199,34 @@
 				},
 				{
 					"path": "src/lib/components/base/input/input-prefix.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-number.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-payment.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-tags.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-tags-outer.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-date.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/input-file.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/input/card-number.ts",
 					"type": "registry:ui"
 				},
 				{
@@ -586,6 +5392,10 @@
 				},
 				{
 					"path": "src/lib/components/base/select/search.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/index.ts",
 					"type": "registry:ui"
 				}
 			]
@@ -828,6 +5638,33 @@
 			]
 		},
 		{
+			"name": "pin-input",
+			"title": "Pin input",
+			"type": "registry:ui",
+			"description": "Untitled UI verification code inputs.",
+			"dependencies": [
+				"bits-ui"
+			],
+			"registryDependencies": [
+				"./form.json",
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/pin-input/pin-input.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/pin-input/pin-input.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/pin-input/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
 			"name": "play-button-icon",
 			"title": "Play button icon",
 			"type": "registry:ui",
@@ -989,11 +5826,16 @@
 			"registryDependencies": [
 				"./form.json",
 				"./cx.json",
-				"./avatar.json"
+				"./avatar.json",
+				"./icons.json"
 			],
 			"files": [
 				{
 					"path": "src/lib/components/base/select/select.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/select/combobox.svelte",
 					"type": "registry:ui"
 				},
 				{
@@ -1052,6 +5894,30 @@
 				},
 				{
 					"path": "src/lib/components/base/slider/index.ts",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "social-buttons",
+			"title": "Social buttons",
+			"type": "registry:ui",
+			"description": "Untitled UI social sign-in buttons.",
+			"registryDependencies": [
+				"./social-icons.json",
+				"./cx.json"
+			],
+			"files": [
+				{
+					"path": "src/lib/components/base/social-buttons/social-button.svelte",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/social-buttons/social-button.styles.ts",
+					"type": "registry:ui"
+				},
+				{
+					"path": "src/lib/components/base/social-buttons/index.ts",
 					"type": "registry:ui"
 				}
 			]

@@ -3,8 +3,16 @@
 	"name": "input",
 	"title": "Input",
 	"type": "registry:ui",
-	"description": "Untitled UI input and input group.",
-	"registryDependencies": ["local:form", "local:cx"],
+	"description": "Untitled UI input family: text, number, payment, tags, date, and file.",
+	"registryDependencies": [
+		"local:form",
+		"local:cx",
+		"local:tooltip",
+		"local:tags",
+		"local:button",
+		"local:file-upload-trigger",
+		"local:payment-icons"
+	],
 	"files": [
 		{
 			"path": "src/lib/components/base/input/input.svelte",
@@ -20,6 +28,34 @@
 		},
 		{
 			"path": "src/lib/components/base/input/input-prefix.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-number.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-payment.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-tags.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-tags-outer.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-date.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/input-file.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/input/card-number.ts",
 			"type": "registry:ui"
 		},
 		{

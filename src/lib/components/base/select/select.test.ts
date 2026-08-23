@@ -26,4 +26,11 @@ describe('select styles', () => {
 		expect(searchSizes.sm.root).toContain('px-3 py-2 gap-2');
 		expect(nativeSizes.lg.icon).toContain('size-5');
 	});
+
+	it('keeps Untitled UI combobox trigger tokens', () => {
+		expect(styles.common.comboTrigger).toContain('rounded-lg');
+		expect(styles.common.comboTrigger).toContain('bg-primary');
+		expect(styles.common.comboInput).toContain('text-transparent');
+		expect(styles.common.shortcutKey).toContain('text-quaternary');
+	});
 });

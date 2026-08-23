@@ -38,6 +38,10 @@
 		{
 			"path": "src/lib/components/base/select/search.svelte",
 			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/index.ts",
+			"type": "registry:ui"
 		}
 	]
 }

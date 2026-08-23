@@ -16,3 +16,14 @@ Claim a work package before writing. If a row exists, do not take that package.
 | slider-progress (wave 3) | wave-3-slider-progress | working tree | done |
 | distribution (wave 4) | wave-4-distribution | working tree | done |
 | qa (wave 5) | wave-5-qa | working tree | done |
+| platform-icons (wave 6) | wave-6-icons | working tree | done |
+| platform-docs-chrome (wave 6) | wave-6-docs-chrome | working tree | done |
+| select-combobox (wave 6) | wave-6-select | working tree | done |
+| input-variants (wave 6) | wave-6-input | working tree | done |
+| pin-input (wave 6) | wave-6-pin | working tree | done |
+| button-utility (wave 6) | wave-6-button-utility | working tree | done |
+| social-buttons (wave 6) | wave-6-social-buttons | working tree | done |
+| form-tooltip (wave 6) | wave-6-form-tooltip | working tree | done |
+| docs-form (wave 6) | wave-6-docs-form | working tree | done |
+| docs-badge-groups (wave 6) | wave-6-docs-badge-groups | working tree | done |
+| qa-nits (wave 6) | wave-6-qa-nits | working tree | done |

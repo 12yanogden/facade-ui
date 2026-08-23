@@ -11,7 +11,7 @@
 @plugin '@tailwindcss/typography';
 @plugin 'tailwindcss-animate';
 
-@custom-variant dark (&:where(.dark-mode, .dark-mode *));
+@custom-variant dark (&:where(.dark-mode, .dark-mode *):not(:where(.light-mode, .light-mode *)));
 @custom-variant label (& [data-label]);
 @custom-variant focus-input-within (&:has(input:focus));
 

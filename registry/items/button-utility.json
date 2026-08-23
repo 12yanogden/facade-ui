@@ -1,0 +1,26 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "button-utility",
+	"title": "Button utility",
+	"type": "registry:ui",
+	"description": "Untitled UI utility button and close button.",
+	"registryDependencies": ["local:cx", "local:tooltip", "local:icons"],
+	"files": [
+		{
+			"path": "src/lib/components/base/button-utility/button-utility.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-utility/close-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-utility/button-utility.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/button-utility/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

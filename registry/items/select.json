@@ -5,10 +5,14 @@
 	"type": "registry:ui",
 	"description": "Untitled UI select.",
 	"dependencies": ["bits-ui"],
-	"registryDependencies": ["local:form", "local:cx", "local:avatar"],
+	"registryDependencies": ["local:form", "local:cx", "local:avatar", "local:icons"],
 	"files": [
 		{
 			"path": "src/lib/components/base/select/select.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/select/combobox.svelte",
 			"type": "registry:ui"
 		},
 		{

@@ -1,0 +1,22 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "social-buttons",
+	"title": "Social buttons",
+	"type": "registry:ui",
+	"description": "Untitled UI social sign-in buttons.",
+	"registryDependencies": ["local:social-icons", "local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/social-buttons/social-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/social-buttons/social-button.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/social-buttons/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

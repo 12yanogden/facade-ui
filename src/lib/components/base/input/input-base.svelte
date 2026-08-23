@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { HTMLInputAttributes } from 'svelte/elements';
+	import { Tooltip } from '$lib/components/base/tooltip';
 	import HelpCircle from '$lib/icons/help-circle.svelte';
 	import type { IconSource } from '$lib/icons/types';
 	import { isIconComponent } from '$lib/icons/types';
@@ -122,19 +123,24 @@
 	/>
 
 	{#if tooltip && !isPassword}
-		<button
-			type="button"
-			class={cx(
-				styles.common.tooltip,
-				invalid && 'hidden',
-				sizeStyles.iconTrailing,
-				context.tooltipClassName,
-				tooltipClassName
-			)}
-			title={tooltip}
-		>
-			<HelpCircle class="size-4 stroke-[2.25px]" />
-		</button>
+		<Tooltip title={tooltip}>
+			{#snippet child({ props })}
+				<button
+					{...props}
+					type="button"
+					class={cx(
+						styles.common.tooltip,
+						invalid && 'hidden',
+						sizeStyles.iconTrailing,
+						context.tooltipClassName,
+						tooltipClassName
+					)}
+					aria-label={tooltip}
+				>
+					<HelpCircle data-icon="help" class="size-4 stroke-[2.25px]" />
+				</button>
+			{/snippet}
+		</Tooltip>
 	{/if}
 
 	{#if !isPassword}

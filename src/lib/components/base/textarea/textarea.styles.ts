@@ -21,7 +21,7 @@ export const styles = sortCx({
 		wrapper: 'group flex h-max w-full flex-col items-start justify-start gap-1.5',
 		root: [
 			'w-full scroll-py-3 rounded-lg bg-primary text-primary shadow-xs ring-1 ring-primary transition duration-100 ease-linear ring-inset placeholder:text-placeholder autofill:rounded-lg autofill:text-primary focus:outline-hidden',
-			'[&::-webkit-resizer]:bg-(image:--resize-handle-bg) [&::-webkit-resizer]:bg-contain dark:[&::-webkit-resizer]:bg-(image:--resize-handle-bg-dark)'
+			'[&::-webkit-resizer]:bg-(image:--resize-handle-bg) [&::-webkit-resizer]:bg-contain [.dark-mode_&::-webkit-resizer]:bg-(image:--resize-handle-bg-dark)'
 		].join(' ')
 	},
 	sizes: {

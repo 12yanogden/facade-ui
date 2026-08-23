@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import type { HTMLLabelAttributes } from 'svelte/elements';
+	import { Tooltip } from '$lib/components/base/tooltip';
 	import HelpCircle from '$lib/icons/help-circle.svelte';
 	import { cx } from '$lib/utils/cx';
 
@@ -42,12 +43,17 @@
 		*
 	</span>
 	{#if tooltip}
-		<button
-			type="button"
-			class="cursor-pointer text-fg-quaternary transition duration-200 hover:text-fg-quaternary_hover focus:text-fg-quaternary_hover"
-			title={tooltipDescription ? `${tooltip}\n${tooltipDescription}` : tooltip}
-		>
-			<HelpCircle class="size-4" />
-		</button>
+		<Tooltip title={tooltip} description={tooltipDescription}>
+			{#snippet child({ props })}
+				<button
+					{...props}
+					type="button"
+					class="cursor-pointer text-fg-quaternary transition duration-200 hover:text-fg-quaternary_hover focus:text-fg-quaternary_hover"
+					aria-label={tooltip}
+				>
+					<HelpCircle data-icon="help" class="size-4" />
+				</button>
+			{/snippet}
+		</Tooltip>
 	{/if}
 </label>

@@ -2,6 +2,7 @@
 	import { MultiSelect, Select } from '$lib/components/base/select';
 	import type { SelectItemType, SelectSize } from '$lib/components/base/select';
 	import Preview from '$lib/docs/preview.svelte';
+	import { Mail01 } from '$lib/icons';
 	import PlaceholderIcon from '$lib/icons/placeholder.svelte';
 
 	const sizes: SelectSize[] = ['sm', 'md', 'lg'];
@@ -51,6 +52,15 @@
 	let nativeValue = $state('olivia');
 	let multiValues = $state<string[]>([]);
 	let multiSizeValues = $state<Record<SelectSize, string[]>>({ sm: [], md: [], lg: [] });
+
+	let comboSizesLight = $state<Record<SelectSize, string>>({ sm: '', md: '', lg: '' });
+	let comboSizesDark = $state<Record<SelectSize, string>>({ sm: '', md: '', lg: '' });
+	let comboIconLight = $state('');
+	let comboIconDark = $state('');
+	let comboDisabledLight = $state('');
+	let comboDisabledDark = $state('');
+	let comboInvalidLight = $state('');
+	let comboInvalidDark = $state('');
 </script>
 
 <svelte:head>
@@ -63,7 +73,9 @@
 		Untitled UI select and multi-select on Bits UI. Single
 		<code class="text-secondary">bind:value</code>
 		is a string; multi-select binds
-		<code class="text-secondary">string[]</code>.
+		<code class="text-secondary">string[]</code>. Use
+		<code class="text-secondary">Select.ComboBox</code>
+		for searchable typeahead.
 	</p>
 
 	<h2 class="mt-10 text-lg font-semibold text-primary">Sizes</h2>
@@ -204,6 +216,118 @@
 				items={members}
 				label="Team member"
 				placeholder="Select team member"
+				hint="Please select a team member."
+				isInvalid
+				isRequired
+				class="w-full max-w-sm"
+			/>
+		</Preview>
+	</div>
+
+	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox</h2>
+	<div class="mt-4 flex flex-col gap-4">
+		<Preview title="ComboBox sizes">
+			{#each sizes as size (size)}
+				<Select.ComboBox
+					{size}
+					bind:value={comboSizesLight[size]}
+					items={members}
+					label={size}
+					placeholder="Search"
+					class="w-full max-w-sm"
+				/>
+			{/each}
+		</Preview>
+		<Preview title="ComboBox sizes" dark={true}>
+			{#each sizes as size (size)}
+				<Select.ComboBox
+					{size}
+					bind:value={comboSizesDark[size]}
+					items={members}
+					label={size}
+					placeholder="Search"
+					class="w-full max-w-sm"
+				/>
+			{/each}
+		</Preview>
+	</div>
+
+	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox icon</h2>
+	<div class="mt-4 flex flex-col gap-4">
+		<Preview title="ComboBox icon">
+			<Select.ComboBox
+				bind:value={comboIconLight}
+				items={members}
+				icon={Mail01}
+				label="Search"
+				hint="This is a hint text to help the user."
+				tooltip="Type to filter team members."
+				placeholder="Search"
+				isRequired
+				class="w-full max-w-sm"
+			/>
+		</Preview>
+		<Preview title="ComboBox icon" dark={true}>
+			<Select.ComboBox
+				bind:value={comboIconDark}
+				items={members}
+				icon={Mail01}
+				label="Search"
+				hint="This is a hint text to help the user."
+				tooltip="Type to filter team members."
+				placeholder="Search"
+				isRequired
+				class="w-full max-w-sm"
+			/>
+		</Preview>
+	</div>
+
+	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox disabled</h2>
+	<div class="mt-4 flex flex-col gap-4">
+		<Preview title="ComboBox disabled">
+			<Select.ComboBox
+				bind:value={comboDisabledLight}
+				items={members}
+				label="Search"
+				placeholder="Search"
+				hint="This field is locked."
+				isDisabled
+				class="w-full max-w-sm"
+			/>
+		</Preview>
+		<Preview title="ComboBox disabled" dark={true}>
+			<Select.ComboBox
+				bind:value={comboDisabledDark}
+				items={members}
+				label="Search"
+				placeholder="Search"
+				hint="This field is locked."
+				isDisabled
+				class="w-full max-w-sm"
+			/>
+		</Preview>
+	</div>
+
+	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox invalid</h2>
+	<div class="mt-4 flex flex-col gap-4">
+		<Preview title="ComboBox invalid">
+			<Select.ComboBox
+				bind:value={comboInvalidLight}
+				items={members}
+				label="Search"
+				placeholder="Search"
+				hint="Please select a team member."
+				isInvalid
+				isRequired
+				class="w-full max-w-sm"
+			/>
+		</Preview>
+		<Preview title="ComboBox invalid" dark={true}>
+			<Select.ComboBox
+				bind:value={comboInvalidDark}
+				items={members}
+				label="Search"
+				placeholder="Search"
 				hint="Please select a team member."
 				isInvalid
 				isRequired

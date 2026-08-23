@@ -11,6 +11,22 @@ function titleCase(slug: string): string {
 		.join(' ');
 }
 
+export function formatNavGroup(group: string): string {
+	if (group.includes(' ')) return group;
+	return group.charAt(0).toUpperCase() + group.slice(1);
+}
+
+/**
+ * Static getting-started links. Icons may be owned by another package; the href
+ * stays `/docs/icons` so the nav item is ready when that page lands.
+ */
+export const gettingStartedNav: NavItem[] = [
+	{ href: '/docs/install', label: 'Install', group: 'Getting started' },
+	{ href: '/docs/theming', label: 'Theming', group: 'Getting started' },
+	{ href: '/docs/dark-mode', label: 'Dark mode', group: 'Getting started' },
+	{ href: '/docs/icons', label: 'Icons', group: 'Getting started' }
+];
+
 /**
  * Docs nav is generated from component routes so parallel agents never edit a shared array.
  * Add a page at `src/routes/components/<name>/+page.svelte` (or `foundations/<name>`) and it appears.
@@ -34,6 +50,10 @@ export function discoverComponentNav(): NavItem[] {
 		.sort((a, b) => a.href.localeCompare(b.href));
 }
 
+export function discoverDocsNav(): NavItem[] {
+	return [...gettingStartedNav, ...discoverComponentNav()];
+}
+
 export function groupNav(items: NavItem[]): { group: string; items: NavItem[] }[] {
 	const groups = new Map<string, NavItem[]>();
 
@@ -43,7 +63,7 @@ export function groupNav(items: NavItem[]): { group: string; items: NavItem[] }[
 		groups.set(item.group, list);
 	}
 
-	const order = ['foundations', 'base', 'docs'];
+	const order = ['Getting started', 'foundations', 'base', 'docs'];
 	return [...groups.entries()]
 		.sort(([a], [b]) => {
 			const ai = order.indexOf(a);

@@ -1,3 +1,16 @@
+<script lang="ts">
+	import { discoverComponentNav } from '$lib/docs/nav';
+	import { registryNameFromPath } from '$lib/docs/registry-name';
+
+	const registryRows = discoverComponentNav()
+		.map((item) => ({
+			href: item.href,
+			label: item.label,
+			name: registryNameFromPath(item.href)
+		}))
+		.filter((row) => row.name);
+</script>
+
 <svelte:head>
 	<title>Install — Facade UI</title>
 </svelte:head>
@@ -39,4 +52,33 @@ npx facade-ui add button</code
 		for the full catalog). Rebuild them with
 		<code class="text-secondary">npm run registry:build</code>.
 	</p>
+
+	<h2 class="mt-10 text-lg font-semibold text-primary">Registry names</h2>
+	<p class="mt-2 text-tertiary">
+		Component docs inject
+		<code class="text-secondary">npx facade-ui add &lt;item&gt;</code>
+		from the route slug. Foundations paths drop
+		<code class="text-secondary">foundations/</code>; hyphenated slugs match the registry name.
+	</p>
+	<div class="mt-4 overflow-x-auto rounded-xl border border-secondary">
+		<table class="w-full text-left text-sm">
+			<thead class="bg-secondary text-tertiary">
+				<tr>
+					<th class="px-4 py-3 font-semibold">Docs route</th>
+					<th class="px-4 py-3 font-semibold">Registry name</th>
+				</tr>
+			</thead>
+			<tbody>
+				{#each registryRows as row (row.href)}
+					<tr class="border-t border-secondary">
+						<td class="px-4 py-3 text-secondary">
+							<a href={row.href} class="font-semibold text-brand-secondary">{row.label}</a>
+							<span class="mt-0.5 block text-xs text-tertiary">{row.href}</span>
+						</td>
+						<td class="px-4 py-3 font-mono text-secondary">{row.name}</td>
+					</tr>
+				{/each}
+			</tbody>
+		</table>
+	</div>
 </div>
