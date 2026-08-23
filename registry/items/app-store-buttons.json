@@ -1,0 +1,94 @@
+{
+	"$schema": "https://shadcn-svelte.com/schema/registry-item.json",
+	"name": "app-store-buttons",
+	"title": "App store buttons",
+	"type": "registry:ui",
+	"description": "Untitled UI mobile app store buttons.",
+	"registryDependencies": ["local:cx"],
+	"files": [
+		{
+			"path": "src/lib/components/base/app-store-buttons/app-store-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/app-store-button.styles.ts",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/google-play-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/google-play-white-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/google-play-button-outline.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/app-store-apple-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/app-store-apple-button-outline.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/galaxy-store-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/galaxy-store-button-outline.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/app-gallery-button.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/app-gallery-button-outline.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/google-play-filled-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/google-play-white-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/google-play-outline-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/apple-store-filled-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/apple-store-outline-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/galaxy-store-filled-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/galaxy-store-outline-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/app-gallery-filled-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/badges/app-gallery-outline-badge.svelte",
+			"type": "registry:ui"
+		},
+		{
+			"path": "src/lib/components/base/app-store-buttons/index.ts",
+			"type": "registry:ui"
+		}
+	]
+}

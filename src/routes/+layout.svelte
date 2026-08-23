@@ -3,7 +3,7 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import ThemeToggle from '$lib/docs/theme-toggle.svelte';
 	import DocsSidebar from '$lib/docs/docs-sidebar.svelte';
-	import InstallCallout from '$lib/docs/install-callout.svelte';
+	import OnThisPage from '$lib/docs/on-this-page.svelte';
 	import { discoverDocsNav, groupNav } from '$lib/docs/nav';
 	import { theme } from '$lib/theme/theme.svelte';
 	import { afterNavigate } from '$app/navigation';
@@ -42,7 +42,7 @@
 	data-theme={theme.dark ? 'dark' : 'light'}
 >
 	<header
-		class="flex shrink-0 items-center justify-between border-b border-secondary px-4 py-3 md:px-6 md:py-4"
+		class="relative z-50 flex shrink-0 items-center justify-between border-b border-secondary bg-primary px-4 py-3 md:px-6"
 	>
 		<div class="flex items-center gap-3">
 			<button
@@ -73,43 +73,61 @@
 					</svg>
 				{/if}
 			</button>
-			<a href="/" class="text-lg font-semibold text-primary">Facade UI</a>
+			<a href="/docs/introduction" class="text-lg font-semibold text-primary">Facade UI</a>
 		</div>
-		<ThemeToggle />
+		<div class="flex items-center gap-2">
+			<a
+				href="https://github.com/12yanogden/facade-ui"
+				class="hidden rounded-lg px-3 py-2 text-sm font-semibold text-secondary hover:bg-primary_hover sm:inline-flex"
+				target="_blank"
+				rel="noreferrer"
+			>
+				GitHub
+			</a>
+			<ThemeToggle />
+		</div>
 	</header>
 
-	<div class="flex min-h-0 flex-1">
+	<div class="relative flex min-h-0 flex-1">
 		<aside
-			class="hidden w-64 shrink-0 overflow-y-auto border-r border-secondary px-6 py-8 md:block"
+			class="hidden w-64 shrink-0 overflow-y-auto border-r border-secondary px-4 py-8 md:block"
 		>
 			<DocsSidebar groups={navGroups} />
 		</aside>
 
-		<main class="min-w-0 flex-1 overflow-y-auto px-4 py-8 md:px-8 md:py-10">
-			<InstallCallout />
-			{@render children()}
+		<main id="docs-scroll" class="min-w-0 flex-1 overflow-y-auto">
+			<div class="mx-auto flex w-full max-w-7xl gap-10 px-4 py-8 md:px-8 md:py-10">
+				<article id="docs-article" class="min-w-0 flex-1">
+					{@render children()}
+				</article>
+				<aside class="hidden w-52 shrink-0 xl:block">
+					<div class="sticky top-8">
+						<OnThisPage />
+					</div>
+				</aside>
+			</div>
 		</main>
+
+		{#if menuOpen}
+			<div
+				class="absolute inset-0 z-40 md:hidden"
+				id="docs-mobile-nav"
+				role="dialog"
+				aria-modal="true"
+				aria-label="Documentation"
+			>
+				<button
+					type="button"
+					class="absolute inset-0 bg-overlay/70"
+					aria-label="Close navigation"
+					onclick={closeMenu}
+				></button>
+				<aside
+					class="relative h-full w-64 overflow-y-auto border-r border-secondary bg-primary px-4 py-8"
+				>
+					<DocsSidebar groups={navGroups} onNavigate={closeMenu} />
+				</aside>
+			</div>
+		{/if}
 	</div>
 </div>
-
-{#if menuOpen}
-	<div
-		class="fixed inset-0 z-40 md:hidden"
-		id="docs-mobile-nav"
-		role="dialog"
-		aria-modal="true"
-		aria-label="Documentation"
-	>
-		<button
-			type="button"
-			class="absolute inset-0 bg-overlay/70"
-			aria-label="Close navigation"
-			onclick={closeMenu}
-		></button>
-		<aside
-			class="relative h-full w-64 overflow-y-auto border-r border-secondary bg-primary px-6 py-8"
-		>
-			<DocsSidebar groups={navGroups} onNavigate={closeMenu} />
-		</aside>
-	</div>
-{/if}

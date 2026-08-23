@@ -1,7 +1,10 @@
 <script lang="ts">
 	import { MultiSelect } from '$lib/components/base/select';
 	import type { SelectItemType, SelectSize } from '$lib/components/base/select';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 
 	const sizes: SelectSize[] = ['sm', 'md', 'lg'];
 
@@ -14,258 +17,187 @@
 		{ id: '@natali', label: 'Natali Craig', supportingText: '@natali' }
 	];
 
-	let defaultLight = $state<string[]>([]);
-	let defaultDark = $state<string[]>([]);
-	let sizeLight = $state<Record<SelectSize, string[]>>({ sm: [], md: [], lg: [] });
-	let sizeDark = $state<Record<SelectSize, string[]>>({ sm: [], md: [], lg: [] });
-	let disabledLight = $state<string[]>(['@olivia']);
-	let disabledDark = $state<string[]>(['@olivia']);
-	let searchOnLight = $state<string[]>([]);
-	let searchOnDark = $state<string[]>([]);
-	let searchOffLight = $state<string[]>([]);
-	let searchOffDark = $state<string[]>([]);
-	let footerLight = $state<string[]>(['@phoenix', '@demi']);
-	let footerDark = $state<string[]>(['@phoenix', '@demi']);
-	let noFooterLight = $state<string[]>([]);
-	let noFooterDark = $state<string[]>([]);
-	let selectAllLight = $state<string[]>([]);
-	let selectAllDark = $state<string[]>([]);
-	let supportingLight = $state<string[]>(['@phoenix', '@olivia']);
-	let supportingDark = $state<string[]>(['@phoenix', '@olivia']);
+	let hero = $state<string[]>(['@phoenix', '@olivia']);
+	let defaultValue = $state<string[]>([]);
+	let sizeValues = $state<Record<SelectSize, string[]>>({ sm: [], md: [], lg: [] });
+	let disabledValue = $state<string[]>(['@olivia']);
+	let searchOn = $state<string[]>([]);
+	let searchOff = $state<string[]>([]);
+	let footerValue = $state<string[]>(['@phoenix', '@demi']);
+	let noFooter = $state<string[]>([]);
+	let selectAll = $state<string[]>([]);
+	let supporting = $state<string[]>(['@phoenix', '@olivia']);
 </script>
 
 <svelte:head>
-	<title>Multi-select — Facade UI</title>
+	<title>Multi select components — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Multi-select</h1>
-	<p class="mt-4 text-tertiary">
-		Untitled UI multi-select on Bits UI.
-		<code class="text-secondary">bind:value</code>
-		is
-		<code class="text-secondary">string[]</code>. Search, footer actions, and
-		<code class="text-secondary">supportingText</code>
-		match the public Untitled API.
+<PageHeader
+	title="Multi select components"
+	copyText="npx facade-ui add multi-select"
+	description="Free and open-source Svelte multi select components built for modern applications and websites. These multi select components are built using Bits UI and styled with Tailwind CSS."
+/>
+
+<ExampleFrame>
+	<MultiSelect
+		bind:value={hero}
+		items={members}
+		label="Teams"
+		hint="This is a hint text to help user."
+		placeholder="Select teams"
+		supportingText="16 users"
+		isRequired
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<InstallTabs item="multi-select" />
+
+<section class="max-w-3xl">
+	<h2 id="multi-select-examples" class="mt-10 text-lg font-semibold text-primary">
+		Multi-select examples
+	</h2>
+	<p class="mt-2 text-tertiary">
+		Below are examples and variations of this multi-select component:
 	</p>
+</section>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Default</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Default">
-			<MultiSelect
-				bind:value={defaultLight}
-				items={members}
-				label="Team members"
-				hint="Select everyone who should be notified."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Default" dark={true}>
-			<MultiSelect
-				bind:value={defaultDark}
-				items={members}
-				label="Team members"
-				hint="Select everyone who should be notified."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Default">
+	<MultiSelect
+		bind:value={defaultValue}
+		items={members}
+		label="Team members"
+		hint="Select everyone who should be notified."
+		placeholder="Select team members"
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Sizes</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Sizes">
-			{#each sizes as size (size)}
-				<MultiSelect
-					{size}
-					bind:value={sizeLight[size]}
-					items={members}
-					label={size}
-					placeholder="Select team members"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-		<Preview title="Sizes" dark={true}>
-			{#each sizes as size (size)}
-				<MultiSelect
-					{size}
-					bind:value={sizeDark[size]}
-					items={members}
-					label={size}
-					placeholder="Select team members"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
+<ExampleFrame title="Sizes" center={false}>
+	<div class="mx-auto flex w-full max-w-sm flex-col gap-4">
+		{#each sizes as size (size)}
+			<MultiSelect
+				{size}
+				bind:value={sizeValues[size]}
+				items={members}
+				label={size}
+				placeholder="Select team members"
+			/>
+		{/each}
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Disabled</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Disabled">
-			<MultiSelect
-				bind:value={disabledLight}
-				items={members}
-				label="Team members"
-				hint="This field is locked."
-				placeholder="Select team members"
-				isDisabled
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Disabled" dark={true}>
-			<MultiSelect
-				bind:value={disabledDark}
-				items={members}
-				label="Team members"
-				hint="This field is locked."
-				placeholder="Select team members"
-				isDisabled
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Disabled">
+	<MultiSelect
+		bind:value={disabledValue}
+		items={members}
+		label="Team members"
+		hint="This field is locked."
+		placeholder="Select team members"
+		isDisabled
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Search</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Search">
-			<MultiSelect
-				bind:value={searchOnLight}
-				items={members}
-				label="Team members"
-				hint="Filter the list from the popover search field."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Search" dark={true}>
-			<MultiSelect
-				bind:value={searchOnDark}
-				items={members}
-				label="Team members"
-				hint="Filter the list from the popover search field."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Search hidden">
-			<MultiSelect
-				bind:value={searchOffLight}
-				items={members}
-				label="Team members"
-				hint="Search is hidden with showSearch false."
-				placeholder="Select team members"
-				showSearch={false}
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Search hidden" dark={true}>
-			<MultiSelect
-				bind:value={searchOffDark}
-				items={members}
-				label="Team members"
-				hint="Search is hidden with showSearch false."
-				placeholder="Select team members"
-				showSearch={false}
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Search">
+	<MultiSelect
+		bind:value={searchOn}
+		items={members}
+		label="Team members"
+		hint="Filter the list from the popover search field."
+		placeholder="Select team members"
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Footer</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Footer">
-			<MultiSelect
-				bind:value={footerLight}
-				items={members}
-				label="Team members"
-				hint="Reset and Select all appear in the footer."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Footer" dark={true}>
-			<MultiSelect
-				bind:value={footerDark}
-				items={members}
-				label="Team members"
-				hint="Reset and Select all appear in the footer."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Footer hidden">
-			<MultiSelect
-				bind:value={noFooterLight}
-				items={members}
-				label="Team members"
-				hint="Footer is hidden with showFooter false."
-				placeholder="Select team members"
-				showFooter={false}
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Footer hidden" dark={true}>
-			<MultiSelect
-				bind:value={noFooterDark}
-				items={members}
-				label="Team members"
-				hint="Footer is hidden with showFooter false."
-				placeholder="Select team members"
-				showFooter={false}
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Search hidden">
+	<MultiSelect
+		bind:value={searchOff}
+		items={members}
+		label="Team members"
+		hint="Search is hidden with showSearch false."
+		placeholder="Select team members"
+		showSearch={false}
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Select all</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Select all">
-			<MultiSelect
-				bind:value={selectAllLight}
-				items={members}
-				label="Team members"
-				hint="Select all skips disabled items."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Select all" dark={true}>
-			<MultiSelect
-				bind:value={selectAllDark}
-				items={members}
-				label="Team members"
-				hint="Select all skips disabled items."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Footer">
+	<MultiSelect
+		bind:value={footerValue}
+		items={members}
+		label="Team members"
+		hint="Reset and Select all appear in the footer."
+		placeholder="Select team members"
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Supporting text</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Supporting text">
-			<MultiSelect
-				bind:value={supportingLight}
-				items={members}
-				label="Teams"
-				hint="supportingText sits next to the selected count."
-				placeholder="Select teams"
-				supportingText="16 users"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Supporting text" dark={true}>
-			<MultiSelect
-				bind:value={supportingDark}
-				items={members}
-				label="Teams"
-				hint="supportingText sits next to the selected count."
-				placeholder="Select teams"
-				supportingText="16 users"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
-</div>
+<ExampleFrame title="Footer hidden">
+	<MultiSelect
+		bind:value={noFooter}
+		items={members}
+		label="Team members"
+		hint="Footer is hidden with showFooter false."
+		placeholder="Select team members"
+		showFooter={false}
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<ExampleFrame title="Select all">
+	<MultiSelect
+		bind:value={selectAll}
+		items={members}
+		label="Team members"
+		hint="Select all skips disabled items."
+		placeholder="Select team members"
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<ExampleFrame title="Supporting text">
+	<MultiSelect
+		bind:value={supporting}
+		items={members}
+		label="Teams"
+		hint="supportingText sits next to the selected count."
+		placeholder="Select teams"
+		supportingText="16 users"
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<Faq
+	items={[
+		{
+			question: 'What sizes are available for the multi-select?',
+			answer: 'The multi-select supports sm, md, and lg. The default size is md.'
+		},
+		{
+			question: 'How do I disable the multi-select?',
+			answer: 'Set isDisabled to true. The trigger applies disabled styling and does not open.'
+		},
+		{
+			question: 'How do I add a select all option?',
+			answer:
+				'Reset and Select all appear in the dropdown footer by default. Select all skips disabled items. Set showFooter to false to hide the footer.'
+		},
+		{
+			question: 'How do I display supporting text next to the selected count?',
+			answer:
+				'Use supportingText to show additional context next to the selected items count, such as "16 users".'
+		},
+		{
+			question: 'How do I hide the search input?',
+			answer:
+				'Set showSearch to false to remove the search field from the popover. Search is on by default.'
+		},
+		{
+			question: 'How do I bind the selection in Svelte 5?',
+			answer:
+				'Use bind:value. The bound value is a string array of selected item ids — not a React Aria Selection set.'
+		}
+	]}
+/>

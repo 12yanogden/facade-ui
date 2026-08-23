@@ -27,3 +27,5 @@ Claim a work package before writing. If a row exists, do not take that package.
 | docs-form (wave 6) | wave-6-docs-form | working tree | done |
 | docs-badge-groups (wave 6) | wave-6-docs-badge-groups | working tree | done |
 | qa-nits (wave 6) | wave-6-qa-nits | working tree | done |
+| docs-site | docs-site-agent | working tree | done |
+| app-store-buttons | app-store-buttons-agent | working tree | done |

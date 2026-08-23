@@ -1,16 +1,18 @@
 <script lang="ts">
 	import { PinInput } from '$lib/components/base/pin-input';
 	import type { PinInputSize } from '$lib/components/base/pin-input';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 
 	const otpSizes: PinInputSize[] = ['xxxs', 'xxs', 'xs'];
 	const sizes: PinInputSize[] = ['sm', 'md', 'lg'];
 
-	let fourLight = $state('');
-	let fourDark = $state('');
-	let separatorLight = $state('');
-	let separatorDark = $state('');
-	let otpLight = $state<Record<PinInputSize, string>>({
+	let hero = $state('');
+	let four = $state('');
+	let separator = $state('');
+	let otp = $state<Record<PinInputSize, string>>({
 		xxxs: '',
 		xxs: '',
 		xs: '',
@@ -18,25 +20,8 @@
 		md: '',
 		lg: ''
 	});
-	let otpDark = $state<Record<PinInputSize, string>>({
-		xxxs: '',
-		xxs: '',
-		xs: '',
-		sm: '',
-		md: '',
-		lg: ''
-	});
-	let disabledLight = $state('');
-	let disabledDark = $state('');
-	let sizeLight = $state<Record<PinInputSize, string>>({
-		xxxs: '',
-		xxs: '',
-		xs: '',
-		sm: '',
-		md: '',
-		lg: ''
-	});
-	let sizeDark = $state<Record<PinInputSize, string>>({
+	let disabled = $state('');
+	let sizeValues = $state<Record<PinInputSize, string>>({
 		xxxs: '',
 		xxs: '',
 		xs: '',
@@ -47,134 +32,112 @@
 </script>
 
 <svelte:head>
-	<title>Pin input — Facade UI</title>
+	<title>Verification code inputs — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Pin input</h1>
-	<p class="mt-4 text-tertiary">
-		Untitled UI verification code inputs on Bits UI PinInput. Sizes
-		<code class="text-secondary">xxxs</code>
-		through
-		<code class="text-secondary">lg</code>, with
-		<code class="text-secondary">bind:value</code>, optional separator, and OTP-style compact sizes.
+<PageHeader
+	title="Verification code inputs"
+	copyText="npx facade-ui add pin-input"
+	description="Free and open-source Svelte verification code input components built for modern applications and websites. These verification code inputs are built using Bits UI PinInput and styled with Tailwind CSS."
+/>
+
+<ExampleFrame>
+	<PinInput
+		bind:value={hero}
+		maxlength={6}
+		separator
+		label="Secure code"
+		hint="This is a hint text to help user."
+		isRequired
+	/>
+</ExampleFrame>
+
+<InstallTabs item="pin-input" />
+
+<section class="max-w-3xl">
+	<h2 id="verification-code-input-examples" class="mt-10 text-lg font-semibold text-primary">
+		Verification code input examples
+	</h2>
+	<p class="mt-2 text-tertiary">
+		Below are examples and variations of this verification code input component:
 	</p>
+</section>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Four digits</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Four digits">
-			<PinInput
-				bind:value={fourLight}
-				label="Secure code"
-				hint="This is a hint text to help user."
-			/>
-		</Preview>
-		<Preview title="Four digits" dark={true}>
-			<PinInput
-				bind:value={fourDark}
-				label="Secure code"
-				hint="This is a hint text to help user."
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Four digits">
+	<PinInput bind:value={four} label="Secure code" hint="This is a hint text to help user." />
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">With separator</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="With separator">
-			<PinInput
-				bind:value={separatorLight}
-				maxlength={6}
-				separator
-				label="Secure code"
-				hint="This is a hint text to help user."
-			/>
-		</Preview>
-		<Preview title="With separator" dark={true}>
-			<PinInput
-				bind:value={separatorDark}
-				maxlength={6}
-				separator
-				label="Secure code"
-				hint="This is a hint text to help user."
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="With separator">
+	<PinInput
+		bind:value={separator}
+		maxlength={6}
+		separator
+		label="Secure code"
+		hint="This is a hint text to help user."
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Input OTP</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Input OTP">
-			<div class="flex flex-col gap-8">
-				{#each otpSizes as size (size)}
-					<PinInput
-						{size}
-						bind:value={otpLight[size]}
-						label="Verification code"
-						hint="This is a hint text to help user."
-						isRequired
-					/>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Input OTP" dark={true}>
-			<div class="flex flex-col gap-8">
-				{#each otpSizes as size (size)}
-					<PinInput
-						{size}
-						bind:value={otpDark[size]}
-						label="Verification code"
-						hint="This is a hint text to help user."
-						isRequired
-					/>
-				{/each}
-			</div>
-		</Preview>
-	</div>
-
-	<h2 class="mt-10 text-lg font-semibold text-primary">Disabled</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Disabled">
+<ExampleFrame title="Input OTP" center={false}>
+	<div class="mx-auto flex flex-col gap-8">
+		{#each otpSizes as size (size)}
 			<PinInput
-				bind:value={disabledLight}
+				{size}
+				bind:value={otp[size]}
+				label="Verification code"
+				hint="This is a hint text to help user."
+				isRequired
+			/>
+		{/each}
+	</div>
+</ExampleFrame>
+
+<ExampleFrame title="Disabled">
+	<PinInput
+		bind:value={disabled}
+		label="Secure code"
+		hint="This is a hint text to help user."
+		isDisabled
+	/>
+</ExampleFrame>
+
+<ExampleFrame title="Sizes" center={false}>
+	<div class="mx-auto flex flex-col gap-8">
+		{#each sizes as size (size)}
+			<PinInput
+				{size}
+				bind:value={sizeValues[size]}
 				label="Secure code"
 				hint="This is a hint text to help user."
-				isDisabled
 			/>
-		</Preview>
-		<Preview title="Disabled" dark={true}>
-			<PinInput
-				bind:value={disabledDark}
-				label="Secure code"
-				hint="This is a hint text to help user."
-				isDisabled
-			/>
-		</Preview>
+		{/each}
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Sizes</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Sizes">
-			<div class="flex flex-col gap-8">
-				{#each sizes as size (size)}
-					<PinInput
-						{size}
-						bind:value={sizeLight[size]}
-						label="Secure code"
-						hint="This is a hint text to help user."
-					/>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Sizes" dark={true}>
-			<div class="flex flex-col gap-8">
-				{#each sizes as size (size)}
-					<PinInput
-						{size}
-						bind:value={sizeDark[size]}
-						label="Secure code"
-						hint="This is a hint text to help user."
-					/>
-				{/each}
-			</div>
-		</Preview>
-	</div>
-</div>
+<Faq
+	items={[
+		{
+			question: 'How do I bind a verification code?',
+			answer:
+				'Use bind:value on PinInput. The bound value is a string of the entered digits. Bits UI PinInput handles focus movement between cells.'
+		},
+		{
+			question: 'What sizes are available for pin inputs?',
+			answer:
+				'Pin inputs support xxxs, xxs, xs, sm, md, and lg. Compact xxxs–xs sizes are for OTP-style fields. The default size is sm.'
+		},
+		{
+			question: 'How do I change the number of digits?',
+			answer:
+				'Set maxlength. Four cells is the default; six is typical for OTP codes with a separator.'
+		},
+		{
+			question: 'How do I add a separator?',
+			answer:
+				'Set separator to true. A divider appears in the middle of the cells — useful for six-digit codes.'
+		},
+		{
+			question: 'How do I disable a pin input?',
+			answer: 'Set isDisabled to true. The cells apply disabled styling and ignore input.'
+		}
+	]}
+/>

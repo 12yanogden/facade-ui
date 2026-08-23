@@ -6,159 +6,125 @@
 		ProgressBarHalfCircle,
 		type ProgressCircleSize
 	} from '$lib/components/base/progress-indicators';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 
 	const circleSizes: ProgressCircleSize[] = ['xxs', 'xs', 'sm'];
 </script>
 
 <svelte:head>
-	<title>Progress indicators — Facade UI</title>
+	<title>Progress indicator components — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Progress indicators</h1>
-	<p class="mt-4 text-tertiary">
-		Untitled UI progress bars and circles. Bars support
-		<code class="text-secondary">right</code>,
-		<code class="text-secondary">bottom</code>,
-		<code class="text-secondary">top-floating</code>, and
-		<code class="text-secondary">bottom-floating</code>
-		labels.
+<PageHeader
+	title="Progress indicator components"
+	copyText="npx facade-ui add progress-indicators"
+	description="Free and open-source Svelte progress indicator components built for modern applications and websites. These progress indicators are built using Bits UI patterns and styled with Tailwind CSS."
+/>
+
+<ExampleFrame>
+	<div class="w-full max-w-xs">
+		<ProgressBar value={40} />
+	</div>
+</ExampleFrame>
+
+<InstallTabs item="progress-indicators" />
+
+<section class="max-w-3xl">
+	<h2 id="progress-indicator-examples" class="mt-10 text-lg font-semibold text-primary">
+		Progress indicator examples
+	</h2>
+	<p class="mt-2 text-tertiary">
+		Below are examples and variations of this progress indicator component:
 	</p>
+</section>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Default</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Default">
-			<div class="w-full max-w-xs">
-				<ProgressBar value={40} />
-			</div>
-		</Preview>
-		<Preview title="Default" dark={true}>
-			<div class="w-full max-w-xs">
-				<ProgressBar value={40} />
-			</div>
-		</Preview>
+<ExampleFrame title="Default">
+	<div class="w-full max-w-xs">
+		<ProgressBar value={40} />
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Text right</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Text right">
-			<div class="w-full max-w-xs">
-				<ProgressBar value={40} labelPosition="right" />
-			</div>
-		</Preview>
-		<Preview title="Text right" dark={true}>
-			<div class="w-full max-w-xs">
-				<ProgressBar value={40} labelPosition="right" />
-			</div>
-		</Preview>
+<ExampleFrame title="Text right">
+	<div class="w-full max-w-xs">
+		<ProgressBar value={40} labelPosition="right" />
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Text bottom</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Text bottom">
-			<div class="w-full max-w-xs">
-				<ProgressBar value={40} labelPosition="bottom" />
-			</div>
-		</Preview>
-		<Preview title="Text bottom" dark={true}>
-			<div class="w-full max-w-xs">
-				<ProgressBar value={40} labelPosition="bottom" />
-			</div>
-		</Preview>
+<ExampleFrame title="Text bottom">
+	<div class="w-full max-w-xs">
+		<ProgressBar value={40} labelPosition="bottom" />
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Text top floating</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Text top floating">
-			<div class="w-full max-w-xs pt-12">
-				<ProgressBar value={40} labelPosition="top-floating" />
-			</div>
-		</Preview>
-		<Preview title="Text top floating" dark={true}>
-			<div class="w-full max-w-xs pt-12">
-				<ProgressBar value={40} labelPosition="top-floating" />
-			</div>
-		</Preview>
+<ExampleFrame title="Text top floating">
+	<div class="w-full max-w-xs pt-12">
+		<ProgressBar value={40} labelPosition="top-floating" />
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Text bottom floating</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Text bottom floating">
-			<div class="w-full max-w-xs pb-12">
-				<ProgressBar value={40} labelPosition="bottom-floating" />
-			</div>
-		</Preview>
-		<Preview title="Text bottom floating" dark={true}>
-			<div class="w-full max-w-xs pb-12">
-				<ProgressBar value={40} labelPosition="bottom-floating" />
-			</div>
-		</Preview>
+<ExampleFrame title="Text bottom floating">
+	<div class="w-full max-w-xs pb-12">
+		<ProgressBar value={40} labelPosition="bottom-floating" />
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Circle</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Circle">
-			{#each circleSizes as size (size)}
-				<ProgressBarCircle {size} value={40} />
-			{/each}
-		</Preview>
-		<Preview title="Circle" dark={true}>
-			{#each circleSizes as size (size)}
-				<ProgressBarCircle {size} value={40} />
-			{/each}
-		</Preview>
-	</div>
+<ExampleFrame title="Circle progress bar">
+	{#each circleSizes as size (size)}
+		<ProgressBarCircle {size} value={40} />
+	{/each}
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Circle with label</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Circle with label">
-			<ProgressBarCircle size="xxs" label="Users" value={40} />
-			<ProgressBarCircle size="xs" label="Active users" value={40} />
-			<ProgressBarCircle size="sm" label="Active users" value={40} />
-		</Preview>
-		<Preview title="Circle with label" dark={true}>
-			<ProgressBarCircle size="xxs" label="Users" value={40} />
-			<ProgressBarCircle size="xs" label="Active users" value={40} />
-			<ProgressBarCircle size="sm" label="Active users" value={40} />
-		</Preview>
-	</div>
+<ExampleFrame title="Circle progress bar label">
+	<ProgressBarCircle size="xxs" label="Users" value={40} />
+	<ProgressBarCircle size="xs" label="Active users" value={40} />
+	<ProgressBarCircle size="sm" label="Active users" value={40} />
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Half circle</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Half circle">
-			{#each circleSizes as size (size)}
-				<ProgressBarHalfCircle {size} value={40} />
-			{/each}
-		</Preview>
-		<Preview title="Half circle" dark={true}>
-			{#each circleSizes as size (size)}
-				<ProgressBarHalfCircle {size} value={40} />
-			{/each}
-		</Preview>
-	</div>
+<ExampleFrame title="Half circle progress bar">
+	{#each circleSizes as size (size)}
+		<ProgressBarHalfCircle {size} value={40} />
+	{/each}
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Half circle with label</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Half circle with label">
-			<ProgressBarHalfCircle size="xxs" label="Users" value={40} />
-			<ProgressBarHalfCircle size="xs" label="Active users" value={40} />
-			<ProgressBarHalfCircle size="sm" label="Active users" value={40} />
-		</Preview>
-		<Preview title="Half circle with label" dark={true}>
-			<ProgressBarHalfCircle size="xxs" label="Users" value={40} />
-			<ProgressBarHalfCircle size="xs" label="Active users" value={40} />
-			<ProgressBarHalfCircle size="sm" label="Active users" value={40} />
-		</Preview>
-	</div>
+<ExampleFrame title="Half circle progress bar label">
+	<ProgressBarHalfCircle size="xxs" label="Users" value={40} />
+	<ProgressBarHalfCircle size="xs" label="Active users" value={40} />
+	<ProgressBarHalfCircle size="sm" label="Active users" value={40} />
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Simple circle</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Simple circle">
-			<CircleProgressBar value={40} />
-		</Preview>
-		<Preview title="Simple circle" dark={true}>
-			<CircleProgressBar value={40} />
-		</Preview>
-	</div>
-</div>
+<ExampleFrame title="Simple circle">
+	<CircleProgressBar value={40} />
+</ExampleFrame>
+
+<Faq
+	items={[
+		{
+			question: 'What label positions are available for progress bars?',
+			answer:
+				'ProgressBar supports right, bottom, top-floating, and bottom-floating. Omit labelPosition to show the bar without a value label.'
+		},
+		{
+			question: 'What sizes are available for circle progress bars?',
+			answer:
+				'ProgressBarCircle and ProgressBarHalfCircle support xxs, xs, sm, md, and lg. Pass size on the component.'
+		},
+		{
+			question: 'How do I format the progress value?',
+			answer:
+				'Pass valueFormatter. It receives the raw value and the percentage, and can return a string or number. The default formatter shows a percentage.'
+		},
+		{
+			question: 'What is the difference between ProgressBarCircle and CircleProgressBar?',
+			answer:
+				'ProgressBarCircle is the Untitled UI circle with sizes and an optional label. CircleProgressBar is a simpler fixed-size circle with the percentage in the center.'
+		},
+		{
+			question: 'Can I set a custom min and max?',
+			answer:
+				'Yes. Pass min and max on any progress indicator. Value is mapped to a percentage between those bounds. The defaults are 0 and 100.'
+		}
+	]}
+/>

@@ -1,24 +1,48 @@
 <script lang="ts">
 	import { UntitledLogo, UntitledLogoMinimal } from '$lib/components/foundations/logo';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 </script>
 
 <svelte:head>
-	<title>Logo — Facade UI</title>
+	<title>Logos — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Logo</h1>
-	<p class="mt-4 text-tertiary">Untitled UI wordmark and minimal mark.</p>
+<PageHeader
+	title="Logos"
+	copyText="npx facade-ui add logo"
+	description="Free and open-source Svelte logo marks built for modern applications and websites. These logos are styled with Tailwind CSS and follow the document theme."
+/>
 
-	<div class="mt-10 flex flex-col gap-4">
-		<Preview title="Wordmark and mark">
-			<UntitledLogo />
-			<UntitledLogoMinimal />
-		</Preview>
-		<Preview title="Wordmark and mark" dark={true}>
-			<UntitledLogo />
-			<UntitledLogoMinimal />
-		</Preview>
-	</div>
-</div>
+<ExampleFrame>
+	<UntitledLogo />
+	<UntitledLogoMinimal />
+</ExampleFrame>
+
+<InstallTabs item="logo" />
+
+<ExampleFrame title="Wordmark and mark">
+	<UntitledLogo />
+	<UntitledLogoMinimal />
+</ExampleFrame>
+
+<Faq
+	items={[
+		{
+			question: 'What logos are included?',
+			answer: 'UntitledLogo is the wordmark with the mark. UntitledLogoMinimal is the mark alone.'
+		},
+		{
+			question: 'How do I import logos?',
+			answer:
+				'Import UntitledLogo and UntitledLogoMinimal from $lib/components/foundations/logo after adding the registry item.'
+		},
+		{
+			question: 'Do logos follow the theme?',
+			answer:
+				'Yes. Paths use fill-fg-primary so the mark follows the document theme, including .dark-mode.'
+		}
+	]}
+/>

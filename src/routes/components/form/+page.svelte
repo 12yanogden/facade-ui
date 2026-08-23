@@ -2,44 +2,26 @@
 	import { Form, HintText, Label } from '$lib/components/base/form';
 	import { Input } from '$lib/components/base/input';
 	import { Textarea } from '$lib/components/base/textarea';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 
-	let labelLight = $state({
+	let label = $state({
 		required: '',
 		invalid: 'not-an-email',
 		tooltip: ''
 	});
-	let labelDark = $state({
-		required: '',
-		invalid: 'not-an-email',
-		tooltip: ''
-	});
-
-	let hintLight = $state({
+	let hint = $state({
 		normal: '',
 		invalid: '',
 		sm: ''
 	});
-	let hintDark = $state({
-		normal: '',
-		invalid: '',
-		sm: ''
-	});
-
-	let textareaLight = $state({
+	let textarea = $state({
 		required: '',
 		invalid: ''
 	});
-	let textareaDark = $state({
-		required: '',
-		invalid: ''
-	});
-
-	let formLight = $state({
-		email: '',
-		bio: ''
-	});
-	let formDark = $state({
+	let form = $state({
 		email: '',
 		bio: ''
 	});
@@ -49,259 +31,165 @@
 	<title>Form — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Form</h1>
-	<p class="mt-4 text-tertiary">
-		Label, HintText, and Form primitives. Compose them with
-		<code class="text-secondary">Input</code>
-		and
-		<code class="text-secondary">Textarea</code>. Label supports required, invalid, and a tooltip
-		overlay.
-	</p>
+<PageHeader
+	title="Form"
+	copyText="npx facade-ui add form"
+	description="Free and open-source Svelte form primitives built for modern applications and websites. Compose Label, HintText, and Form with inputs and textareas, styled with Tailwind CSS."
+/>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Label</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Required, invalid, tooltip">
-			<Form class="flex w-full max-w-sm flex-col gap-4">
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="label-required" isRequired>Email</Label>
-					<Input
-						id="label-required"
-						type="email"
-						placeholder="you@example.com"
-						isRequired
-						bind:value={labelLight.required}
-					/>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="label-invalid" isInvalid isRequired>Email</Label>
-					<Input
-						id="label-invalid"
-						type="email"
-						isInvalid
-						isRequired
-						bind:value={labelLight.invalid}
-					/>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label
-						for="label-tooltip"
-						tooltip="We'll never share your email."
-						tooltipDescription="Used only for account recovery."
-					>
-						Email
-					</Label>
-					<Input id="label-tooltip" type="email" bind:value={labelLight.tooltip} />
-				</div>
-			</Form>
-		</Preview>
-		<Preview title="Required, invalid, tooltip" dark>
-			<Form class="flex w-full max-w-sm flex-col gap-4">
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="label-required-dark" isRequired>Email</Label>
-					<Input
-						id="label-required-dark"
-						type="email"
-						placeholder="you@example.com"
-						isRequired
-						bind:value={labelDark.required}
-					/>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="label-invalid-dark" isInvalid isRequired>Email</Label>
-					<Input
-						id="label-invalid-dark"
-						type="email"
-						isInvalid
-						isRequired
-						bind:value={labelDark.invalid}
-					/>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label
-						for="label-tooltip-dark"
-						tooltip="We'll never share your email."
-						tooltipDescription="Used only for account recovery."
-					>
-						Email
-					</Label>
-					<Input id="label-tooltip-dark" type="email" bind:value={labelDark.tooltip} />
-				</div>
-			</Form>
-		</Preview>
-	</div>
+<ExampleFrame>
+	<Form class="flex w-full max-w-sm flex-col gap-4" onsubmit={(event) => event.preventDefault()}>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="hero-email" isRequired>Email</Label>
+			<Input
+				id="hero-email"
+				type="email"
+				placeholder="you@example.com"
+				isRequired
+				bind:value={form.email}
+			/>
+			<HintText>We'll never share your email.</HintText>
+		</div>
+	</Form>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Hint text</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Normal, invalid, sm">
-			<div class="flex w-full max-w-sm flex-col gap-4">
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="hint-normal">Workspace name</Label>
-					<Input id="hint-normal" bind:value={hintLight.normal} />
-					<HintText>This is shown to your team.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="hint-invalid" isInvalid>Workspace name</Label>
-					<Input id="hint-invalid" isInvalid bind:value={hintLight.invalid} />
-					<HintText isInvalid>Name is already taken.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="hint-sm">Workspace name</Label>
-					<Input id="hint-sm" bind:value={hintLight.sm} />
-					<HintText size="sm">Small hint under the field.</HintText>
-				</div>
-			</div>
-		</Preview>
-		<Preview title="Normal, invalid, sm" dark>
-			<div class="flex w-full max-w-sm flex-col gap-4">
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="hint-normal-dark">Workspace name</Label>
-					<Input id="hint-normal-dark" bind:value={hintDark.normal} />
-					<HintText>This is shown to your team.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="hint-invalid-dark" isInvalid>Workspace name</Label>
-					<Input id="hint-invalid-dark" isInvalid bind:value={hintDark.invalid} />
-					<HintText isInvalid>Name is already taken.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="hint-sm-dark">Workspace name</Label>
-					<Input id="hint-sm-dark" bind:value={hintDark.sm} />
-					<HintText size="sm">Small hint under the field.</HintText>
-				</div>
-			</div>
-		</Preview>
-	</div>
+<InstallTabs item="form" />
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Textarea</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Required, invalid">
-			<div class="flex w-full max-w-sm flex-col gap-4">
-				<div class="flex w-full flex-col gap-1.5">
-					<Label
-						for="textarea-required"
-						isRequired
-						tooltip="Shown on your public profile."
-						tooltipDescription="Keep it short and friendly."
-					>
-						Bio
-					</Label>
-					<Textarea
-						id="textarea-required"
-						placeholder="Enter a description..."
-						isRequired
-						rows={3}
-						bind:value={textareaLight.required}
-					/>
-					<HintText>This appears on your public profile.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="textarea-invalid" isInvalid isRequired>Bio</Label>
-					<Textarea
-						id="textarea-invalid"
-						placeholder="Enter a description..."
-						isInvalid
-						isRequired
-						rows={3}
-						bind:value={textareaLight.invalid}
-					/>
-					<HintText isInvalid>Description is required.</HintText>
-				</div>
-			</div>
-		</Preview>
-		<Preview title="Required, invalid" dark>
-			<div class="flex w-full max-w-sm flex-col gap-4">
-				<div class="flex w-full flex-col gap-1.5">
-					<Label
-						for="textarea-required-dark"
-						isRequired
-						tooltip="Shown on your public profile."
-						tooltipDescription="Keep it short and friendly."
-					>
-						Bio
-					</Label>
-					<Textarea
-						id="textarea-required-dark"
-						placeholder="Enter a description..."
-						isRequired
-						rows={3}
-						bind:value={textareaDark.required}
-					/>
-					<HintText>This appears on your public profile.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="textarea-invalid-dark" isInvalid isRequired>Bio</Label>
-					<Textarea
-						id="textarea-invalid-dark"
-						placeholder="Enter a description..."
-						isInvalid
-						isRequired
-						rows={3}
-						bind:value={textareaDark.invalid}
-					/>
-					<HintText isInvalid>Description is required.</HintText>
-				</div>
-			</div>
-		</Preview>
-	</div>
+<section class="max-w-3xl">
+	<h2 id="form-examples" class="mt-10 text-lg font-semibold text-primary">Form examples</h2>
+	<p class="mt-2 text-tertiary">Below are examples and variations of these form primitives:</p>
+</section>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Form</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Input and textarea">
-			<Form
-				class="flex w-full max-w-sm flex-col gap-4"
-				onsubmit={(event) => event.preventDefault()}
+<ExampleFrame title="Label">
+	<Form class="flex w-full max-w-sm flex-col gap-4">
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="label-required" isRequired>Email</Label>
+			<Input
+				id="label-required"
+				type="email"
+				placeholder="you@example.com"
+				isRequired
+				bind:value={label.required}
+			/>
+		</div>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="label-invalid" isInvalid isRequired>Email</Label>
+			<Input id="label-invalid" type="email" isInvalid isRequired bind:value={label.invalid} />
+		</div>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label
+				for="label-tooltip"
+				tooltip="We'll never share your email."
+				tooltipDescription="Used only for account recovery."
 			>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="form-email" isRequired>Email</Label>
-					<Input
-						id="form-email"
-						type="email"
-						placeholder="you@example.com"
-						isRequired
-						bind:value={formLight.email}
-					/>
-					<HintText>We'll never share your email.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="form-bio" tooltip="Shown on your public profile.">Bio</Label>
-					<Textarea
-						id="form-bio"
-						placeholder="Enter a description..."
-						rows={3}
-						bind:value={formLight.bio}
-					/>
-					<HintText size="sm">Optional. Keep it under a few sentences.</HintText>
-				</div>
-			</Form>
-		</Preview>
-		<Preview title="Input and textarea" dark>
-			<Form
-				class="flex w-full max-w-sm flex-col gap-4"
-				onsubmit={(event) => event.preventDefault()}
-			>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="form-email-dark" isRequired>Email</Label>
-					<Input
-						id="form-email-dark"
-						type="email"
-						placeholder="you@example.com"
-						isRequired
-						bind:value={formDark.email}
-					/>
-					<HintText>We'll never share your email.</HintText>
-				</div>
-				<div class="flex w-full flex-col gap-1.5">
-					<Label for="form-bio-dark" tooltip="Shown on your public profile.">Bio</Label>
-					<Textarea
-						id="form-bio-dark"
-						placeholder="Enter a description..."
-						rows={3}
-						bind:value={formDark.bio}
-					/>
-					<HintText size="sm">Optional. Keep it under a few sentences.</HintText>
-				</div>
-			</Form>
-		</Preview>
+				Email
+			</Label>
+			<Input id="label-tooltip" type="email" bind:value={label.tooltip} />
+		</div>
+	</Form>
+</ExampleFrame>
+
+<ExampleFrame title="Hint text">
+	<div class="flex w-full max-w-sm flex-col gap-4">
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="hint-normal">Workspace name</Label>
+			<Input id="hint-normal" bind:value={hint.normal} />
+			<HintText>This is shown to your team.</HintText>
+		</div>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="hint-invalid" isInvalid>Workspace name</Label>
+			<Input id="hint-invalid" isInvalid bind:value={hint.invalid} />
+			<HintText isInvalid>Name is already taken.</HintText>
+		</div>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="hint-sm">Workspace name</Label>
+			<Input id="hint-sm" bind:value={hint.sm} />
+			<HintText size="sm">Small hint under the field.</HintText>
+		</div>
 	</div>
-</div>
+</ExampleFrame>
+
+<ExampleFrame title="Textarea">
+	<div class="flex w-full max-w-sm flex-col gap-4">
+		<div class="flex w-full flex-col gap-1.5">
+			<Label
+				for="textarea-required"
+				isRequired
+				tooltip="Shown on your public profile."
+				tooltipDescription="Keep it short and friendly."
+			>
+				Bio
+			</Label>
+			<Textarea
+				id="textarea-required"
+				placeholder="Enter a description..."
+				isRequired
+				rows={3}
+				bind:value={textarea.required}
+			/>
+			<HintText>This appears on your public profile.</HintText>
+		</div>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="textarea-invalid" isInvalid isRequired>Bio</Label>
+			<Textarea
+				id="textarea-invalid"
+				placeholder="Enter a description..."
+				isInvalid
+				isRequired
+				rows={3}
+				bind:value={textarea.invalid}
+			/>
+			<HintText isInvalid>Description is required.</HintText>
+		</div>
+	</div>
+</ExampleFrame>
+
+<ExampleFrame title="Form">
+	<Form class="flex w-full max-w-sm flex-col gap-4" onsubmit={(event) => event.preventDefault()}>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="form-email" isRequired>Email</Label>
+			<Input
+				id="form-email"
+				type="email"
+				placeholder="you@example.com"
+				isRequired
+				bind:value={form.email}
+			/>
+			<HintText>We'll never share your email.</HintText>
+		</div>
+		<div class="flex w-full flex-col gap-1.5">
+			<Label for="form-bio" tooltip="Shown on your public profile.">Bio</Label>
+			<Textarea id="form-bio" placeholder="Enter a description..." rows={3} bind:value={form.bio} />
+			<HintText size="sm">Optional. Keep it under a few sentences.</HintText>
+		</div>
+	</Form>
+</ExampleFrame>
+
+<Faq
+	items={[
+		{
+			question: 'What primitives are included?',
+			answer:
+				'Form is a thin form wrapper. Label marks a field as required or invalid and can show a tooltip. HintText renders helper or error text under a field.'
+		},
+		{
+			question: 'How do I show a required field?',
+			answer:
+				'Set isRequired on Label. An asterisk appears next to the label. Pair it with isRequired on the input so the native field is also required.'
+		},
+		{
+			question: 'How do I show an invalid field?',
+			answer:
+				'Set isInvalid on Label, the input, and HintText. The label asterisk and hint switch to the error color.'
+		},
+		{
+			question: 'How do I add a tooltip to a label?',
+			answer:
+				'Pass tooltip for the title and tooltipDescription for supporting text. Label renders a help icon that opens the tooltip.'
+		},
+		{
+			question: 'What sizes does HintText support?',
+			answer: 'HintText supports sm and md. md is the default. Use sm for secondary helper copy.'
+		}
+	]}
+/>

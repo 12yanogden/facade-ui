@@ -6,7 +6,10 @@
  * (`/components/foundations/featured-icon` → `featured-icon`).
  * Add an override here only when a route slug is not the registry name.
  */
-export const SLUG_TO_REGISTRY: Record<string, string> = {};
+export const SLUG_TO_REGISTRY: Record<string, string> = {
+	'badge-groups': 'badges',
+	'app-store-buttons': 'app-store-buttons'
+};
 
 const registryFiles = import.meta.glob('/registry/items/*.json');
 

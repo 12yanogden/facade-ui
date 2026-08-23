@@ -14,15 +14,15 @@
 		/** Forced dark island. Kept so existing pages (`<Preview dark>`) stay isolated. */
 		dark?: boolean;
 		/**
-		 * Token island. Defaults to `dark` when `dark` is set, otherwise `light`
-		 * so a light card stays light even when `<html>` has `.dark-mode`.
-		 * Use `inherit` to follow the document theme (no wrapper class).
+		 * Token island. Defaults to `dark` when `dark` is set, otherwise `inherit`
+		 * so examples follow the document theme toggle. Pass `light` or `dark`
+		 * to force a local island.
 		 */
 		theme?: PreviewTheme;
 		children: Snippet;
 	} = $props();
 
-	let mode = $derived<PreviewTheme>(theme ?? (dark ? 'dark' : 'light'));
+	let mode = $derived<PreviewTheme>(theme ?? (dark ? 'dark' : 'inherit'));
 	let modeClass = $derived(
 		mode === 'inherit' ? undefined : mode === 'dark' ? 'dark-mode' : 'light-mode'
 	);

@@ -16,18 +16,22 @@
 	}
 </script>
 
-<nav class="flex flex-col gap-6">
+<nav class="flex flex-col gap-8">
 	{#each groups as { group, items } (group)}
 		<div>
-			<h2 class="mb-2 text-xs font-semibold text-tertiary">{formatNavGroup(group)}</h2>
-			<ul class="flex flex-col gap-1">
+			<h2 class="mb-2 text-xs font-semibold tracking-wide text-tertiary uppercase">
+				{formatNavGroup(group)}
+			</h2>
+			<ul class="flex flex-col gap-0.5">
 				{#each items as item (item.href)}
 					<li>
 						<a
 							href={item.href}
 							class={cx(
-								'text-sm font-semibold',
-								isActive(item.href) ? 'text-brand-secondary' : 'text-secondary'
+								'block rounded-md px-2 py-1.5 text-sm font-semibold',
+								isActive(item.href)
+									? 'bg-primary_hover text-brand-secondary'
+									: 'text-secondary hover:bg-primary_hover'
 							)}
 							onclick={() => onNavigate?.()}
 						>

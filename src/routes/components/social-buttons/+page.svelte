@@ -5,7 +5,10 @@
 		SocialButtonSize,
 		SocialButtonSocial
 	} from '$lib/components/base/social-buttons';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 
 	const providers: { social: SocialButtonSocial; label: string }[] = [
 		{ social: 'google', label: 'Google' },
@@ -20,207 +23,152 @@
 	const sizes: SocialButtonSize[] = ['md', 'lg'];
 	const groupProviders = providers.slice(0, 3);
 
-	let lightClicked = $state<string | null>(null);
-	let darkClicked = $state<string | null>(null);
+	let lastPressed = $state<string | null>(null);
 </script>
 
 <svelte:head>
 	<title>Social buttons — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Social buttons</h1>
-	<p class="mt-4 text-tertiary">
-		Sign-in / auth CTAs (Google, Apple, Facebook, X, Figma, Dribbble) — not the
-		<code class="text-secondary">Social icons</code>
-		foundation dump. Marks are imported from that package; this component is the button chrome,
-		<code class="text-secondary">social</code>
-		+
-		<code class="text-secondary">color</code>
-		(
-		<code class="text-secondary">brand</code>
-		/
-		<code class="text-secondary">color</code>
-		/
-		<code class="text-secondary">gray</code>
-		). Untitled React names the variant
-		<code class="text-secondary">theme</code>
-		; both props work.
-	</p>
+<PageHeader
+	title="Social button components"
+	copyText="npx facade-ui add social-buttons"
+	description="Free and open-source Svelte social buttons built with Bits UI patterns and Tailwind CSS."
+/>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Sign in</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Brand">
-			{#each providers as { social, label } (social)}
-				<SocialButton
-					{social}
-					color="brand"
-					onclick={() => {
-						lightClicked = social;
-					}}
-				>
-					Sign in with {label}
-				</SocialButton>
-			{/each}
-		</Preview>
-		{#if lightClicked}
-			<p class="text-sm text-tertiary">Last pressed (light): {lightClicked}</p>
-		{/if}
-		<Preview title="Brand" dark={true}>
-			{#each providers as { social, label } (social)}
-				<SocialButton
-					{social}
-					color="brand"
-					onclick={() => {
-						darkClicked = social;
-					}}
-				>
-					Sign in with {label}
-				</SocialButton>
-			{/each}
-		</Preview>
-		{#if darkClicked}
-			<p class="text-sm text-tertiary">Last pressed (dark): {darkClicked}</p>
-		{/if}
-	</div>
-
-	<h2 class="mt-10 text-lg font-semibold text-primary">Colors</h2>
-	<p class="mt-2 text-sm text-tertiary">
-		Each provider at
-		<code class="text-secondary">brand</code>,
-		<code class="text-secondary">color</code>, and
-		<code class="text-secondary">gray</code>.
-	</p>
-	{#each providers as { social, label } (social)}
-		<div class="mt-4 flex flex-col gap-4">
-			<Preview title={label}>
-				{#each colors as color (color)}
-					<SocialButton {social} {color}>Sign in with {label}</SocialButton>
-				{/each}
-			</Preview>
-			<Preview title={label} dark={true}>
-				{#each colors as color (color)}
-					<SocialButton {social} {color}>Sign in with {label}</SocialButton>
-				{/each}
-			</Preview>
-		</div>
+<ExampleFrame>
+	{#each groupProviders as { social, label } (social)}
+		<SocialButton {social} color="brand">Sign in with {label}</SocialButton>
 	{/each}
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Sizes</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Sizes">
-			{#each sizes as size (size)}
-				<SocialButton social="google" {size}>Sign in with Google ({size})</SocialButton>
-			{/each}
-		</Preview>
-		<Preview title="Sizes" dark={true}>
-			{#each sizes as size (size)}
-				<SocialButton social="google" {size}>Sign in with Google ({size})</SocialButton>
-			{/each}
-		</Preview>
-	</div>
+<InstallTabs item="social-buttons" />
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Social button groups</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Brand group">
-			<div class="flex w-full max-w-xs flex-col gap-3">
-				{#each groupProviders as { social, label } (social)}
-					<SocialButton {social} color="brand" class="w-full">
-						Sign in with {label}
-					</SocialButton>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Brand group" dark={true}>
-			<div class="flex w-full max-w-xs flex-col gap-3">
-				{#each groupProviders as { social, label } (social)}
-					<SocialButton {social} color="brand" class="w-full">
-						Sign in with {label}
-					</SocialButton>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Icons brand group">
-			{#each groupProviders as { social, label } (social)}
-				<SocialButton {social} color="brand" aria-label="Sign in with {label}" />
-			{/each}
-		</Preview>
-		<Preview title="Icons brand group" dark={true}>
-			{#each groupProviders as { social, label } (social)}
-				<SocialButton {social} color="brand" aria-label="Sign in with {label}" />
-			{/each}
-		</Preview>
-		<Preview title="Color group">
-			<div class="flex w-full max-w-xs flex-col gap-3">
-				{#each groupProviders as { social, label } (social)}
-					<SocialButton {social} color="color" class="w-full">
-						Sign in with {label}
-					</SocialButton>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Color group" dark={true}>
-			<div class="flex w-full max-w-xs flex-col gap-3">
-				{#each groupProviders as { social, label } (social)}
-					<SocialButton {social} color="color" class="w-full">
-						Sign in with {label}
-					</SocialButton>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Icons color group">
-			{#each groupProviders as { social, label } (social)}
-				<SocialButton {social} color="color" aria-label="Sign in with {label}" />
-			{/each}
-		</Preview>
-		<Preview title="Icons color group" dark={true}>
-			{#each groupProviders as { social, label } (social)}
-				<SocialButton {social} color="color" aria-label="Sign in with {label}" />
-			{/each}
-		</Preview>
-		<Preview title="Gray group">
-			<div class="flex w-full max-w-xs flex-col gap-3">
-				{#each groupProviders as { social, label } (social)}
-					<SocialButton {social} color="gray" class="w-full">
-						Sign in with {label}
-					</SocialButton>
-				{/each}
-			</div>
-		</Preview>
-		<Preview title="Gray group" dark={true}>
-			<div class="flex w-full max-w-xs flex-col gap-3">
-				{#each groupProviders as { social, label } (social)}
-					<SocialButton {social} color="gray" class="w-full">
-						Sign in with {label}
-					</SocialButton>
-				{/each}
-			</div>
-		</Preview>
-	</div>
+<section class="max-w-3xl">
+	<h2 id="social-button-examples" class="mt-10 text-lg font-semibold text-primary">
+		Social button examples
+	</h2>
+	<p class="mt-2 text-tertiary">
+		Below are examples and variations of this social button component:
+	</p>
+</section>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Link as button</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="href">
-			<SocialButton social="google" href="/docs/install">Sign in with Google</SocialButton>
-			<SocialButton social="x" color="gray" href="/docs/theming">Sign in with X</SocialButton>
-		</Preview>
-		<Preview title="href" dark={true}>
-			<SocialButton social="google" href="/docs/install">Sign in with Google</SocialButton>
-			<SocialButton social="x" color="gray" href="/docs/theming">Sign in with X</SocialButton>
-		</Preview>
-	</div>
+{#each providers as { social, label } (social)}
+	<ExampleFrame title="{label} social buttons">
+		{#each colors as color (color)}
+			<SocialButton
+				{social}
+				{color}
+				onclick={() => {
+					lastPressed = social;
+				}}
+			>
+				Sign in with {label}
+			</SocialButton>
+		{/each}
+	</ExampleFrame>
+{/each}
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Disabled</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Disabled">
-			<SocialButton social="google" isDisabled>Sign in with Google</SocialButton>
-			<SocialButton social="facebook" color="brand" isDisabled>Sign in with Facebook</SocialButton>
-			<SocialButton social="apple" href="/docs/install" isDisabled>Sign in with Apple</SocialButton>
-		</Preview>
-		<Preview title="Disabled" dark={true}>
-			<SocialButton social="google" isDisabled>Sign in with Google</SocialButton>
-			<SocialButton social="facebook" color="brand" isDisabled>Sign in with Facebook</SocialButton>
-			<SocialButton social="apple" href="/docs/install" isDisabled>Sign in with Apple</SocialButton>
-		</Preview>
+{#if lastPressed}
+	<p class="mt-2 text-sm text-tertiary">Last pressed: {lastPressed}</p>
+{/if}
+
+<ExampleFrame title="Sizes">
+	{#each sizes as size (size)}
+		<SocialButton social="google" {size}>Sign in with Google ({size})</SocialButton>
+	{/each}
+</ExampleFrame>
+
+<section class="max-w-3xl">
+	<h2 id="social-button-group-examples" class="mt-10 text-lg font-semibold text-primary">
+		Social button group examples
+	</h2>
+	<p class="mt-2 text-tertiary">
+		Below are examples and variations of this social button group component:
+	</p>
+</section>
+
+<ExampleFrame title="Brand social buttons group">
+	<div class="flex w-full max-w-xs flex-col gap-3">
+		{#each groupProviders as { social, label } (social)}
+			<SocialButton {social} color="brand" class="w-full">Sign in with {label}</SocialButton>
+		{/each}
 	</div>
-</div>
+</ExampleFrame>
+
+<ExampleFrame title="Icons brand social buttons group">
+	{#each groupProviders as { social, label } (social)}
+		<SocialButton {social} color="brand" aria-label="Sign in with {label}" />
+	{/each}
+</ExampleFrame>
+
+<ExampleFrame title="Color social buttons group">
+	<div class="flex w-full max-w-xs flex-col gap-3">
+		{#each groupProviders as { social, label } (social)}
+			<SocialButton {social} color="color" class="w-full">Sign in with {label}</SocialButton>
+		{/each}
+	</div>
+</ExampleFrame>
+
+<ExampleFrame title="Icons color social buttons group">
+	{#each groupProviders as { social, label } (social)}
+		<SocialButton {social} color="color" aria-label="Sign in with {label}" />
+	{/each}
+</ExampleFrame>
+
+<ExampleFrame title="Gray social buttons group">
+	<div class="flex w-full max-w-xs flex-col gap-3">
+		{#each groupProviders as { social, label } (social)}
+			<SocialButton {social} color="gray" class="w-full">Sign in with {label}</SocialButton>
+		{/each}
+	</div>
+</ExampleFrame>
+
+<ExampleFrame title="Link as button">
+	<SocialButton social="google" href="/docs/install">Sign in with Google</SocialButton>
+	<SocialButton social="x" color="gray" href="/docs/theming">Sign in with X</SocialButton>
+</ExampleFrame>
+
+<ExampleFrame title="Disabled">
+	<SocialButton social="google" isDisabled>Sign in with Google</SocialButton>
+	<SocialButton social="facebook" color="brand" isDisabled>Sign in with Facebook</SocialButton>
+	<SocialButton social="apple" href="/docs/install" isDisabled>Sign in with Apple</SocialButton>
+</ExampleFrame>
+
+<Faq
+	items={[
+		{
+			question: 'Which providers are available?',
+			answer:
+				'SocialButton supports google, facebook, apple, x (or twitter), figma, and dribbble (or dribble). Marks come from the social icons foundation package.'
+		},
+		{
+			question: 'What colors are available for social buttons?',
+			answer:
+				'Use color (or the Untitled theme alias) with brand, color, or gray. Brand fills the button with the provider color. Color keeps a gray chrome and a colorful mark. Gray uses muted chrome and mark.'
+		},
+		{
+			question: 'What sizes are available for social buttons?',
+			answer: 'Social buttons support md and lg. The default size is lg.'
+		},
+		{
+			question: 'How do I make an icon-only social button?',
+			answer:
+				'Omit children so only the provider mark renders. Set aria-label so the control stays accessible.'
+		},
+		{
+			question: 'Can I use social buttons for navigation?',
+			answer:
+				'Yes. Pass href to render an anchor that keeps social-button styles. Use onclick for sign-in actions that are not navigation.'
+		},
+		{
+			question: 'How do I disable a social button?',
+			answer:
+				'Set isDisabled. This applies disabled styling and prevents clicks, including when href is set.'
+		},
+		{
+			question: 'How do I make a social button take the full width of its container?',
+			answer: 'Add the w-full class via the class prop. Stack grouped buttons in a flex column.'
+		}
+	]}
+/>

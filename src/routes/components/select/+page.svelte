@@ -1,7 +1,10 @@
 <script lang="ts">
 	import { MultiSelect, Select } from '$lib/components/base/select';
 	import type { SelectItemType, SelectSize } from '$lib/components/base/select';
-	import Preview from '$lib/docs/preview.svelte';
+	import ExampleFrame from '$lib/docs/example-frame.svelte';
+	import Faq from '$lib/docs/faq.svelte';
+	import InstallTabs from '$lib/docs/install-tabs.svelte';
+	import PageHeader from '$lib/docs/page-header.svelte';
 	import { Mail01 } from '$lib/icons';
 	import PlaceholderIcon from '$lib/icons/placeholder.svelte';
 
@@ -43,6 +46,7 @@
 		{ id: 'marketing', label: 'Marketing', icon: PlaceholderIcon }
 	];
 
+	let hero = $state('');
 	let sizeValues = $state<Record<SelectSize, string>>({ sm: '', md: '', lg: '' });
 	let supporting = $state('');
 	let avatarValue = $state('');
@@ -52,369 +56,231 @@
 	let nativeValue = $state('olivia');
 	let multiValues = $state<string[]>([]);
 	let multiSizeValues = $state<Record<SelectSize, string[]>>({ sm: [], md: [], lg: [] });
-
-	let comboSizesLight = $state<Record<SelectSize, string>>({ sm: '', md: '', lg: '' });
-	let comboSizesDark = $state<Record<SelectSize, string>>({ sm: '', md: '', lg: '' });
-	let comboIconLight = $state('');
-	let comboIconDark = $state('');
-	let comboDisabledLight = $state('');
-	let comboDisabledDark = $state('');
-	let comboInvalidLight = $state('');
-	let comboInvalidDark = $state('');
+	let comboSizes = $state<Record<SelectSize, string>>({ sm: '', md: '', lg: '' });
+	let comboIcon = $state('');
+	let comboDisabled = $state('');
+	let comboInvalid = $state('');
 </script>
 
 <svelte:head>
-	<title>Select — Facade UI</title>
+	<title>Select components — Facade UI</title>
 </svelte:head>
 
-<div class="mx-auto max-w-3xl">
-	<h1 class="text-display-sm font-semibold text-primary">Select</h1>
-	<p class="mt-4 text-tertiary">
-		Untitled UI select and multi-select on Bits UI. Single
-		<code class="text-secondary">bind:value</code>
-		is a string; multi-select binds
-		<code class="text-secondary">string[]</code>. Use
-		<code class="text-secondary">Select.ComboBox</code>
-		for searchable typeahead.
-	</p>
+<PageHeader
+	title="Select components"
+	copyText="npx facade-ui add select"
+	description="Free and open-source Svelte select components built for modern applications and websites. These select components are built using Bits UI and styled with Tailwind CSS."
+/>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Sizes</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Sizes">
-			{#each sizes as size (size)}
-				<Select
-					{size}
-					bind:value={sizeValues[size]}
-					items={members}
-					label={size}
-					placeholder="Select team member"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-		<Preview title="Sizes" dark={true}>
-			{#each sizes as size (size)}
-				<Select
-					{size}
-					bind:value={sizeValues[size]}
-					items={members}
-					label={size}
-					placeholder="Select team member"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-	</div>
+<ExampleFrame>
+	<Select
+		bind:value={hero}
+		items={members}
+		label="Team member"
+		hint="This is a hint text to help user."
+		placeholder="Select team member"
+		isRequired
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Supporting text</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Supporting text">
+<InstallTabs item="select" />
+
+<section class="max-w-3xl">
+	<h2 id="select-examples" class="mt-10 text-lg font-semibold text-primary">Select examples</h2>
+	<p class="mt-2 text-tertiary">Below are examples and variations of this select component:</p>
+</section>
+
+<ExampleFrame title="Sizes" center={false}>
+	<div class="mx-auto flex w-full max-w-sm flex-col gap-4">
+		{#each sizes as size (size)}
 			<Select
-				bind:value={supporting}
+				{size}
+				bind:value={sizeValues[size]}
 				items={members}
-				label="Team member"
-				hint="This is a hint text to help the user."
-				tooltip="Choose who should receive this invite."
+				label={size}
 				placeholder="Select team member"
-				isRequired
-				class="w-full max-w-sm"
 			/>
-		</Preview>
-		<Preview title="Supporting text" dark={true}>
-			<Select
-				bind:value={supporting}
-				items={members}
-				label="Team member"
-				hint="This is a hint text to help the user."
-				tooltip="Choose who should receive this invite."
-				placeholder="Select team member"
-				isRequired
-				class="w-full max-w-sm"
-			/>
-		</Preview>
+		{/each}
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Avatar and icon</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Avatar and icon">
-			<Select
-				bind:value={avatarValue}
-				items={avatars}
-				label="Assignee"
-				placeholder="Select teammate"
-				class="w-full max-w-sm"
-			/>
-			<Select
-				bind:value={iconValue}
-				items={withIcons}
-				label="Department"
-				placeholder="Select department"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Avatar and icon" dark={true}>
-			<Select
-				bind:value={avatarValue}
-				items={avatars}
-				label="Assignee"
-				placeholder="Select teammate"
-				class="w-full max-w-sm"
-			/>
-			<Select
-				bind:value={iconValue}
-				items={withIcons}
-				label="Department"
-				placeholder="Select department"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
+<ExampleFrame title="Supporting text">
+	<Select
+		bind:value={supporting}
+		items={members}
+		label="Team member"
+		hint="This is a hint text to help the user."
+		tooltip="Choose who should receive this invite."
+		placeholder="Select team member"
+		isRequired
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<ExampleFrame title="Avatar and icon" center={false}>
+	<div class="mx-auto flex w-full max-w-sm flex-col gap-4">
+		<Select
+			bind:value={avatarValue}
+			items={avatars}
+			label="Assignee"
+			placeholder="Select teammate"
+		/>
+		<Select
+			bind:value={iconValue}
+			items={withIcons}
+			label="Department"
+			placeholder="Select department"
+		/>
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Disabled</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Disabled">
-			<Select
-				bind:value={disabledValue}
-				items={members}
-				label="Team member"
-				placeholder="Select team member"
-				hint="This field is locked."
-				isDisabled
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Disabled" dark={true}>
-			<Select
-				bind:value={disabledValue}
-				items={members}
-				label="Team member"
-				placeholder="Select team member"
-				hint="This field is locked."
-				isDisabled
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Disabled">
+	<Select
+		bind:value={disabledValue}
+		items={members}
+		label="Team member"
+		placeholder="Select team member"
+		hint="This field is locked."
+		isDisabled
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Invalid</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Invalid">
-			<Select
-				bind:value={invalidValue}
-				items={members}
-				label="Team member"
-				placeholder="Select team member"
-				hint="Please select a team member."
-				isInvalid
-				isRequired
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="Invalid" dark={true}>
-			<Select
-				bind:value={invalidValue}
-				items={members}
-				label="Team member"
-				placeholder="Select team member"
-				hint="Please select a team member."
-				isInvalid
-				isRequired
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="Invalid">
+	<Select
+		bind:value={invalidValue}
+		items={members}
+		label="Team member"
+		placeholder="Select team member"
+		hint="Please select a team member."
+		isInvalid
+		isRequired
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="ComboBox sizes">
-			{#each sizes as size (size)}
-				<Select.ComboBox
-					{size}
-					bind:value={comboSizesLight[size]}
-					items={members}
-					label={size}
-					placeholder="Search"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-		<Preview title="ComboBox sizes" dark={true}>
-			{#each sizes as size (size)}
-				<Select.ComboBox
-					{size}
-					bind:value={comboSizesDark[size]}
-					items={members}
-					label={size}
-					placeholder="Search"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-	</div>
-
-	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox icon</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="ComboBox icon">
+<ExampleFrame title="ComboBox" center={false}>
+	<div class="mx-auto flex w-full max-w-sm flex-col gap-4">
+		{#each sizes as size (size)}
 			<Select.ComboBox
-				bind:value={comboIconLight}
+				{size}
+				bind:value={comboSizes[size]}
 				items={members}
-				icon={Mail01}
-				label="Search"
-				hint="This is a hint text to help the user."
-				tooltip="Type to filter team members."
+				label={size}
 				placeholder="Search"
-				isRequired
-				class="w-full max-w-sm"
 			/>
-		</Preview>
-		<Preview title="ComboBox icon" dark={true}>
-			<Select.ComboBox
-				bind:value={comboIconDark}
-				items={members}
-				icon={Mail01}
-				label="Search"
-				hint="This is a hint text to help the user."
-				tooltip="Type to filter team members."
-				placeholder="Search"
-				isRequired
-				class="w-full max-w-sm"
-			/>
-		</Preview>
+		{/each}
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox disabled</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="ComboBox disabled">
-			<Select.ComboBox
-				bind:value={comboDisabledLight}
-				items={members}
-				label="Search"
-				placeholder="Search"
-				hint="This field is locked."
-				isDisabled
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="ComboBox disabled" dark={true}>
-			<Select.ComboBox
-				bind:value={comboDisabledDark}
-				items={members}
-				label="Search"
-				placeholder="Search"
-				hint="This field is locked."
-				isDisabled
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="ComboBox icon">
+	<Select.ComboBox
+		bind:value={comboIcon}
+		items={members}
+		icon={Mail01}
+		label="Search"
+		hint="This is a hint text to help the user."
+		tooltip="Type to filter team members."
+		placeholder="Search"
+		isRequired
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">ComboBox invalid</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="ComboBox invalid">
-			<Select.ComboBox
-				bind:value={comboInvalidLight}
-				items={members}
-				label="Search"
-				placeholder="Search"
-				hint="Please select a team member."
-				isInvalid
-				isRequired
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-		<Preview title="ComboBox invalid" dark={true}>
-			<Select.ComboBox
-				bind:value={comboInvalidDark}
-				items={members}
-				label="Search"
-				placeholder="Search"
-				hint="Please select a team member."
-				isInvalid
-				isRequired
-				class="w-full max-w-sm"
-			/>
-		</Preview>
-	</div>
+<ExampleFrame title="ComboBox disabled">
+	<Select.ComboBox
+		bind:value={comboDisabled}
+		items={members}
+		label="Search"
+		placeholder="Search"
+		hint="This field is locked."
+		isDisabled
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Multi-select</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Multi-select">
+<ExampleFrame title="ComboBox invalid">
+	<Select.ComboBox
+		bind:value={comboInvalid}
+		items={members}
+		label="Search"
+		placeholder="Search"
+		hint="Please select a team member."
+		isInvalid
+		isRequired
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<ExampleFrame title="Multi-select">
+	<MultiSelect
+		bind:value={multiValues}
+		items={members}
+		label="Team members"
+		hint="Select everyone who should be notified."
+		placeholder="Select team members"
+		class="w-full max-w-sm"
+	/>
+</ExampleFrame>
+
+<ExampleFrame title="Multi-select sizes" center={false}>
+	<div class="mx-auto flex w-full max-w-sm flex-col gap-4">
+		{#each sizes as size (size)}
 			<MultiSelect
-				bind:value={multiValues}
+				{size}
+				bind:value={multiSizeValues[size]}
 				items={members}
-				label="Team members"
-				hint="Select everyone who should be notified."
+				label={size}
 				placeholder="Select team members"
-				class="w-full max-w-sm"
 			/>
-		</Preview>
-		<Preview title="Multi-select" dark={true}>
-			<MultiSelect
-				bind:value={multiValues}
-				items={members}
-				label="Team members"
-				hint="Select everyone who should be notified."
-				placeholder="Select team members"
-				class="w-full max-w-sm"
-			/>
-		</Preview>
+		{/each}
 	</div>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Multi-select sizes</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Multi-select sizes">
-			{#each sizes as size (size)}
-				<MultiSelect
-					{size}
-					bind:value={multiSizeValues[size]}
-					items={members}
-					label={size}
-					placeholder="Select team members"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-		<Preview title="Multi-select sizes" dark={true}>
-			{#each sizes as size (size)}
-				<MultiSelect
-					{size}
-					bind:value={multiSizeValues[size]}
-					items={members}
-					label={size}
-					placeholder="Select team members"
-					class="w-full max-w-sm"
-				/>
-			{/each}
-		</Preview>
-	</div>
+<ExampleFrame title="Native">
+	<Select.Native
+		bind:value={nativeValue}
+		label="Team member"
+		hint="Native select fallback."
+		class="w-full max-w-sm"
+		options={[
+			{ label: 'Olivia Rhye', value: 'olivia' },
+			{ label: 'Phoenix Baker', value: 'phoenix' },
+			{ label: 'Lana Steiner', value: 'lana' }
+		]}
+	/>
+</ExampleFrame>
 
-	<h2 class="mt-10 text-lg font-semibold text-primary">Native</h2>
-	<div class="mt-4 flex flex-col gap-4">
-		<Preview title="Native">
-			<Select.Native
-				bind:value={nativeValue}
-				label="Team member"
-				hint="Native select fallback."
-				class="w-full max-w-sm"
-				options={[
-					{ label: 'Olivia Rhye', value: 'olivia' },
-					{ label: 'Phoenix Baker', value: 'phoenix' },
-					{ label: 'Lana Steiner', value: 'lana' }
-				]}
-			/>
-		</Preview>
-		<Preview title="Native" dark={true}>
-			<Select.Native
-				bind:value={nativeValue}
-				label="Team member"
-				hint="Native select fallback."
-				class="w-full max-w-sm"
-				options={[
-					{ label: 'Olivia Rhye', value: 'olivia' },
-					{ label: 'Phoenix Baker', value: 'phoenix' },
-					{ label: 'Lana Steiner', value: 'lana' }
-				]}
-			/>
-		</Preview>
-	</div>
-</div>
+<Faq
+	items={[
+		{
+			question: 'What sizes are available for the select?',
+			answer: 'The select supports sm, md, and lg. The default size is sm.'
+		},
+		{
+			question: 'How do I disable the select?',
+			answer: 'Set isDisabled to true. The trigger applies disabled styling and does not open.'
+		},
+		{
+			question: 'Can I add a search to the select?',
+			answer:
+				'Yes. Use Select.ComboBox instead of Select for searchable typeahead. Bind the selected id with bind:value.'
+		},
+		{
+			question: 'How do I add icons or avatars to select items?',
+			answer:
+				'Pass icon for a leading icon or avatarUrl for a leading avatar on each item. You can also pass icon on Select.ComboBox to show an icon in the trigger.'
+		},
+		{
+			question: 'How do I bind the selected value in Svelte 5?',
+			answer:
+				'Use bind:value. Single select binds a string id. MultiSelect binds a string array. Select.Native binds the option value.'
+		},
+		{
+			question: 'Is the select accessible?',
+			answer:
+				'Yes. The select is built on Bits UI, which provides keyboard navigation, screen reader support, and ARIA attributes.'
+		}
+	]}
+/>
